@@ -1,0 +1,15 @@
+{
+  "name": "Hospital navy and teal",
+  "dataColors": ["#1E2A8A", "#2E9C93", "#C9CEEE", "#BFE3DF", "#C0392B", "#3B4058"],
+  "background": "#FFFFFF",
+  "foreground": "#14182B",
+  "tableAccent": "#1E2A8A",
+  "good": "#2E9C93",
+  "bad": "#C0392B",
+  "neutral": "#C9CEEE",
+  "textClasses": {
+    "title": { "fontFace": "Aptos Display", "fontSize": 15, "color": "#14182B" },
+    "label": { "fontFace": "Aptos", "fontSize": 11, "color": "#14182B" },
+    "callout": { "fontFace": "Aptos Display", "fontSize": 28, "color": "#1E2A8A" }
+  }
+}

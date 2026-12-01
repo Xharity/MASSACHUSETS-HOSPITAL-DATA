@@ -1,0 +1,975 @@
+patient_key,patient_id,gender,race,ethnicity,county,birth_date,death_date,is_deceased,age_at_last_record,age_band
+1,002bc307-2fff-04ba-161b-98cce123e226,Female,white,nonhispanic,Norfolk County,1933-08-13,,false,88,80 plus
+2,0034fe01-207f-275f-6b4b-821f7b0af044,Female,asian,nonhispanic,Norfolk County,1984-01-27,,false,37,35 to 49
+3,00abe029-00fa-a666-34f5-258a36978f6d,Female,white,hispanic,Norfolk County,1962-08-08,,false,59,50 to 64
+4,010ff9c1-564b-6e32-09f4-29cb4224bba9,Male,white,nonhispanic,Suffolk County,1952-11-02,,false,64,50 to 64
+5,01274098-150f-8211-6150-29f2a2da266c,Female,white,nonhispanic,Suffolk County,1929-05-15,2011-02-03,true,81,80 plus
+6,01296e88-f6d9-1c18-cf91-87523325e034,Female,hawaiian,hispanic,Suffolk County,1979-12-29,,false,41,35 to 49
+7,015ecc1c-4488-c56d-92c3-c9c94fcf0514,Male,white,nonhispanic,Suffolk County,1928-07-25,,false,93,80 plus
+8,01c497f8-aaf9-51d6-d6fd-6de9a5dad750,Male,white,hispanic,Suffolk County,1935-02-15,2016-01-02,true,80,80 plus
+9,01d788c7-60ac-6415-4cf2-7ecc9ab3aabf,Female,white,nonhispanic,Norfolk County,1927-09-08,2013-06-26,true,85,80 plus
+10,0226f105-2572-1c6f-15f0-1aa0438e40d0,Female,black,nonhispanic,Suffolk County,1933-05-10,,false,88,80 plus
+11,0292e8ad-61bf-0676-db49-fb08c34db695,Female,white,nonhispanic,Norfolk County,1931-04-21,,false,89,80 plus
+12,02b80efd-efca-43aa-457c-9115da86f227,Female,white,hispanic,Suffolk County,1946-04-02,,false,73,65 to 79
+13,0330487c-5d77-02a9-9f11-b3cc01d306cd,Female,white,nonhispanic,Norfolk County,1939-05-16,,false,81,80 plus
+14,03751d2d-391e-a681-dbf6-4255e9f01e18,Male,white,nonhispanic,Suffolk County,1926-07-14,,false,94,80 plus
+15,0425b284-e697-937d-a00b-6fda0f1b9710,Female,black,nonhispanic,Suffolk County,1948-02-28,2017-01-19,true,68,65 to 79
+16,04439011-6a76-8606-1879-2a630330d1d1,Female,white,nonhispanic,Suffolk County,1977-06-29,,false,44,35 to 49
+17,050a0341-c954-2856-b3a6-580f8a3aaf84,Female,black,nonhispanic,Suffolk County,1956-01-19,,false,64,50 to 64
+18,0517eef6-a917-9ec3-dea0-cb101e2af480,Male,white,nonhispanic,Suffolk County,1973-02-26,2017-02-13,true,43,35 to 49
+19,051e55f6-9b04-c10d-5d2a-b99dbdf9fda9,Male,black,hispanic,Suffolk County,1990-04-17,,false,31,18 to 34
+20,05d01b8d-1f54-dad3-6b0d-af245e0d83ce,Female,white,nonhispanic,Suffolk County,1977-04-29,,false,41,35 to 49
+21,06c23fff-c29a-3eae-0456-4f7cb34d4fe7,Male,asian,hispanic,Suffolk County,1983-07-29,,false,38,35 to 49
+22,072ed90c-aeaf-099a-a10c-cfb468d37977,Female,white,nonhispanic,Middlesex County,1952-11-10,,false,65,65 to 79
+23,07e7f8a0-1bfd-3af8-2bd0-29f1dbe9633c,Female,white,nonhispanic,Suffolk County,1923-03-16,,false,98,80 plus
+24,083fef2b-5804-930e-e92f-27a698c870d6,Male,black,nonhispanic,Middlesex County,1928-01-04,,false,93,80 plus
+25,08b1750c-48cc-06b7-2d03-a37d367c34be,Female,asian,nonhispanic,Suffolk County,1945-10-15,,false,75,65 to 79
+26,095f27e6-5343-895f-cdd1-670ffeb7eb13,Male,white,hispanic,Suffolk County,1924-12-13,,false,96,80 plus
+27,09821486-2d2a-8a14-17c8-7c6d78baee05,Male,white,nonhispanic,Middlesex County,1926-08-24,,false,95,80 plus
+28,0989e14c-0621-b9cc-1219-fb92c0927232,Male,white,nonhispanic,Suffolk County,1976-10-18,,false,44,35 to 49
+29,09acf4d1-62d0-3cb1-f123-fb09dbd28e60,Male,white,nonhispanic,Norfolk County,1931-12-28,2017-07-16,true,85,80 plus
+30,09e0ec41-cd4c-50b2-b425-824013777beb,Male,other,nonhispanic,Suffolk County,1983-11-02,,false,37,35 to 49
+31,09e300d4-71f6-d2c2-88ea-27b607513e96,Female,white,nonhispanic,Suffolk County,1953-10-25,,false,68,65 to 79
+32,09ed0d53-f114-873c-302a-8b3b16b91de9,Male,native,nonhispanic,Suffolk County,1982-08-31,,false,38,35 to 49
+33,0a170c59-c745-cf8b-d832-ba6a1ea0417c,Female,white,nonhispanic,Suffolk County,1952-12-06,2018-07-21,true,65,65 to 79
+34,0a385e4d-2b35-616a-59f1-ea679679cc9f,Male,white,nonhispanic,Norfolk County,1935-06-14,,false,86,80 plus
+35,0a4359a9-c0bf-6a9d-f1d7-b06e979af479,Male,white,nonhispanic,Suffolk County,1953-04-04,,false,68,65 to 79
+36,0ae9e2d7-2f7f-a684-4ac0-c42d491a9708,Female,white,nonhispanic,Suffolk County,1923-08-08,,false,97,80 plus
+37,0af19d06-6f3a-443d-0ec1-ffb3847ed795,Female,asian,nonhispanic,Suffolk County,1977-07-23,,false,43,35 to 49
+38,0b85d7d4-a13c-8077-3f4a-18f815e641c5,Male,white,nonhispanic,Norfolk County,1948-08-21,,false,71,65 to 79
+39,0bd4835a-7d93-ed23-85a3-e552ab1c33dc,Male,asian,nonhispanic,Suffolk County,1966-11-09,,false,55,50 to 64
+40,0bdce2af-fa5f-8860-ed77-3cf56323d3a6,Female,white,nonhispanic,Suffolk County,1979-05-07,,false,42,35 to 49
+41,0be1bdd3-049e-4eaa-3b43-347904cfffb0,Female,asian,nonhispanic,Suffolk County,1974-12-06,,false,46,35 to 49
+42,0c122290-8c15-77ac-b418-2fea4e8a8e6a,Male,white,nonhispanic,Suffolk County,1974-04-27,,false,47,35 to 49
+43,0c5abaaf-01be-55ac-a808-3afc6407fe0b,Female,white,nonhispanic,Middlesex County,1935-04-13,,false,86,80 plus
+44,0ce02b8e-bb05-13f4-4d54-202f8418673f,Male,white,nonhispanic,Suffolk County,1939-05-07,,false,82,80 plus
+45,0ce49233-2b01-ef26-e9d9-036950db4586,Male,white,nonhispanic,Norfolk County,1964-06-01,,false,56,50 to 64
+46,0d131071-8a0f-0dfa-0d65-2bcb93d628a0,Male,asian,hispanic,Suffolk County,1932-10-27,,false,88,80 plus
+47,0d624a9d-fd1c-c62a-a1ac-b851d0329d28,Female,white,nonhispanic,Suffolk County,1988-05-19,,false,33,18 to 34
+48,0d8c3506-e145-4689-b1b8-caed8a68ca4c,Female,white,nonhispanic,Plymouth County,1968-01-27,,false,53,50 to 64
+49,0d8ca926-d721-32c7-b7e4-e2770f45f4ab,Female,white,nonhispanic,Suffolk County,1977-02-05,,false,44,35 to 49
+50,0e02b297-527d-b5ea-30e5-690c82541243,Male,black,nonhispanic,Middlesex County,1983-04-11,,false,30,18 to 34
+51,0ec939a0-559c-7bc9-db9c-a7feae58634a,Female,white,nonhispanic,Norfolk County,1953-11-09,,false,67,65 to 79
+52,0ecff71d-c81d-3bef-9769-eba85ea6c82a,Male,white,nonhispanic,Plymouth County,1932-07-15,,false,87,80 plus
+53,0f754d9d-ddb1-aa7d-9252-cd614ba73a99,Female,black,nonhispanic,Suffolk County,1950-11-19,,false,70,65 to 79
+54,0f8742d2-594e-de70-fc35-5413dd1c108f,Male,white,nonhispanic,Suffolk County,1941-11-28,,false,79,65 to 79
+55,0fd3c446-4569-9833-c951-0c92c199f07b,Male,white,nonhispanic,Middlesex County,1966-09-25,,false,54,50 to 64
+56,102be01d-73ab-4e7c-6b48-dc775d48f392,Male,black,nonhispanic,Suffolk County,1927-04-22,2017-09-29,true,90,80 plus
+57,103d9313-a3f2-ce7f-c7c4-613dd9d51b3b,Female,asian,nonhispanic,Suffolk County,1929-08-28,,false,92,80 plus
+58,10cfe101-812b-77fc-5354-56c22d29b9eb,Female,white,nonhispanic,Suffolk County,1946-01-13,,false,75,65 to 79
+59,10db24b0-27dc-876d-a3f5-a0f3d2fe03b4,Male,white,hispanic,Suffolk County,1974-04-22,,false,47,35 to 49
+60,10ecda86-203c-0e31-2a07-c47726523449,Female,white,nonhispanic,Middlesex County,1980-12-24,,false,40,35 to 49
+61,10f53ab6-8a1a-f523-0e49-4ed08248ae65,Male,black,nonhispanic,Plymouth County,1975-05-20,,false,45,35 to 49
+62,11766433-08db-8155-ef97-93f7e26fe443,Female,white,nonhispanic,Middlesex County,1953-04-17,2015-02-19,true,61,50 to 64
+63,11844ff2-5918-bb2f-5b7d-65aa702f0cd8,Female,white,nonhispanic,Suffolk County,1968-10-08,,false,53,50 to 64
+64,11901ea9-e6ef-852d-7f87-77d91aa2c472,Male,white,hispanic,Suffolk County,1931-02-27,2012-07-03,true,81,80 plus
+65,124708bf-0f78-e8a7-bcc9-a2dbbe22b05e,Female,other,nonhispanic,Suffolk County,1943-10-04,,false,78,65 to 79
+66,1278fd47-3048-8534-9bc5-07a90d596b01,Female,other,nonhispanic,Suffolk County,1991-11-27,,false,30,18 to 34
+67,12e05e42-1c47-1284-9c84-b1c242839fc3,Female,white,nonhispanic,Norfolk County,1950-04-14,,false,71,65 to 79
+68,12f0d3df-7ea9-3005-ea7e-a4c829536a12,Female,white,nonhispanic,Suffolk County,1939-07-05,2020-10-15,true,81,80 plus
+69,13034028-798b-3965-89ff-1c925a10203e,Female,white,nonhispanic,Suffolk County,1954-09-25,,false,66,65 to 79
+70,134d6b6b-8c0c-920f-dbd6-fb1e02c936d9,Male,white,nonhispanic,Suffolk County,1934-07-15,,false,87,80 plus
+71,1375a6a6-5638-8af1-dc4f-2aa58220d36d,Female,white,nonhispanic,Middlesex County,1926-10-18,,false,95,80 plus
+72,13b6b204-43fd-39a0-68a2-96d5023a268a,Male,white,hispanic,Suffolk County,1952-06-30,,false,69,65 to 79
+73,13c6f26e-17b7-f534-04db-78a26b26018d,Female,white,nonhispanic,Suffolk County,1940-10-31,,false,80,80 plus
+74,13eb71d4-0aba-a2c7-f00c-0371d8cbbd2d,Female,native,nonhispanic,Suffolk County,1926-08-07,2019-05-21,true,92,80 plus
+75,14198630-bbb8-5460-80ca-f9b7dce23527,Male,asian,nonhispanic,Suffolk County,1967-03-24,,false,54,50 to 64
+76,1433001f-a2c3-b2ca-6482-2052272b1f8a,Female,white,nonhispanic,Middlesex County,1947-08-09,,false,73,65 to 79
+77,1479fdc7-1f9c-1058-3e83-91c45bb58db5,Female,hawaiian,nonhispanic,Suffolk County,1961-03-28,,false,60,50 to 64
+78,14b89c1c-8d06-f023-7272-cea523b92c2e,Male,white,hispanic,Suffolk County,1947-01-02,,false,74,65 to 79
+79,14c9ca6f-b990-8b49-f3ce-6cb5a9b5624c,Male,white,nonhispanic,Suffolk County,1973-02-16,,false,48,35 to 49
+80,14ea6514-9483-5799-65a6-cbc2967c6df6,Male,white,nonhispanic,Plymouth County,1960-03-19,,false,61,50 to 64
+81,14f63f0d-c6fd-de06-05ab-81f3fed8c7d1,Male,white,nonhispanic,Plymouth County,1985-02-27,,false,36,35 to 49
+82,14fac7f6-418c-407d-d65f-a1159923cfd3,Female,white,nonhispanic,Norfolk County,1973-05-25,,false,48,35 to 49
+83,166e3d0d-77e4-14eb-4f9a-a38ba652e45e,Male,black,nonhispanic,Middlesex County,1934-10-07,,false,77,65 to 79
+84,1685befc-4c9e-a69f-d65f-952abe34c74c,Male,white,hispanic,Suffolk County,1974-04-21,,false,40,35 to 49
+85,16ebad97-3986-cd97-44fe-36515ab6ad45,Male,black,nonhispanic,Suffolk County,1933-08-24,,false,87,80 plus
+86,1712d26d-822d-1e3a-2267-0a9dba31d7c8,Female,white,nonhispanic,Plymouth County,1929-06-30,,false,92,80 plus
+87,17171e7a-4f3e-6d97-cc8d-bbcede20f9a7,Male,white,nonhispanic,Middlesex County,1937-12-30,,false,81,80 plus
+88,1754e352-78e5-4923-0b2c-3adff788479d,Female,white,nonhispanic,Norfolk County,1927-09-08,,false,92,80 plus
+89,1799f9c9-78a4-4821-364e-31e2c9a43a5b,Male,white,nonhispanic,Suffolk County,1931-02-10,2015-05-05,true,84,80 plus
+90,183df435-4190-060e-8f8e-bf63c572b266,Female,asian,nonhispanic,Middlesex County,1957-11-08,,false,63,50 to 64
+91,1847e010-e06a-4a1b-ec78-aef7bb58788f,Male,white,nonhispanic,Middlesex County,1962-12-11,,false,51,50 to 64
+92,18786b24-6a29-4c58-8a62-fbf6fafdab9c,Female,asian,nonhispanic,Middlesex County,1983-10-19,,false,34,18 to 34
+93,187dd60c-abb1-c51d-c8b4-f86c06d4e34d,Male,black,hispanic,Suffolk County,1935-06-25,2019-05-31,true,83,80 plus
+94,18953a4f-7434-b343-3b81-87af6436f8fe,Female,black,nonhispanic,Suffolk County,1966-11-29,,false,55,50 to 64
+95,18e7819f-5407-9d84-de9f-27a4d5526695,Female,white,nonhispanic,Norfolk County,1944-10-16,,false,77,65 to 79
+96,192330d7-15e7-77f3-46cb-6ee916a1c6fb,Male,asian,nonhispanic,Middlesex County,1924-12-08,,false,97,80 plus
+97,199efcd5-d957-4955-36e0-e365ebccaf8d,Female,white,nonhispanic,Suffolk County,1923-01-18,,false,98,80 plus
+98,19d9c6b1-6a1c-7ba3-8648-e0150491a7a7,Female,white,hispanic,Suffolk County,1930-03-06,,false,91,80 plus
+99,19e7fef9-9b88-ebb5-7704-b238be88f5fc,Female,white,hispanic,Suffolk County,1948-12-17,,false,73,65 to 79
+100,19ef49c6-8540-6309-4dec-524ee697e943,Male,white,hispanic,Suffolk County,1961-10-28,,false,60,50 to 64
+101,19fa4e8b-62d9-0c8e-a046-33976641084b,Female,asian,nonhispanic,Norfolk County,1975-02-22,,false,46,35 to 49
+102,1a3939a9-e4f0-2a02-7697-8ae70501501b,Male,white,nonhispanic,Suffolk County,1924-06-21,,false,95,80 plus
+103,1a452603-0f36-96e9-cdd2-5cb7b86d38af,Female,asian,nonhispanic,Middlesex County,1941-08-04,,false,79,65 to 79
+104,1b11225b-e282-a8a3-ce63-2336e3f28f57,Male,white,nonhispanic,Plymouth County,1952-10-31,,false,68,65 to 79
+105,1b444e26-f29f-bcce-31dc-6f9b7c70a840,Male,black,nonhispanic,Suffolk County,1955-10-09,,false,66,65 to 79
+106,1b688d87-54e4-6e11-ed65-900080ffef5f,Male,asian,nonhispanic,Suffolk County,1960-03-17,,false,59,50 to 64
+107,1b8c0ea6-2004-fae4-e087-6eb0ad25ea5d,Male,white,nonhispanic,Suffolk County,1984-03-22,,false,37,35 to 49
+108,1bfeb285-817e-4eda-6fbb-609706127115,Male,white,hispanic,Suffolk County,1929-04-01,,false,89,80 plus
+109,1c035e9d-e300-9bbd-e20f-c4f4e817907f,Female,white,nonhispanic,Suffolk County,1979-01-31,,false,42,35 to 49
+110,1c1077aa-6ced-5e7f-9c1c-0265f92f5f7e,Female,white,hispanic,Suffolk County,1970-06-03,,false,51,50 to 64
+111,1c108ed8-584c-711e-723a-37239da0981b,Female,white,nonhispanic,Suffolk County,1932-09-03,,false,89,80 plus
+112,1c619a14-8489-3f35-86f9-546051689805,Female,white,nonhispanic,Suffolk County,1951-05-03,,false,69,65 to 79
+113,1c814968-4abd-64bb-6c0d-127b09b30d2f,Male,white,nonhispanic,Norfolk County,1953-03-14,,false,68,65 to 79
+114,1cc1289f-eda2-1cca-3dc9-02b958c16e32,Male,asian,nonhispanic,Suffolk County,1966-12-08,,false,55,50 to 64
+115,1dd9fc50-7082-dafb-0ac9-a83151b90522,Female,white,nonhispanic,Suffolk County,1933-11-04,,false,87,80 plus
+116,1de6b30f-817f-01be-4b7d-333a0d8e5041,Female,white,nonhispanic,Suffolk County,1929-06-10,2013-07-04,true,84,80 plus
+117,1de7f7d8-0468-7291-f980-2c7bf2e4fcf1,Male,white,nonhispanic,Norfolk County,1923-02-01,,false,98,80 plus
+118,1e3e52c8-ac41-f00c-9525-e3bc13761601,Male,white,nonhispanic,Middlesex County,1922-10-13,,false,98,80 plus
+119,1e6969b4-e19b-0fdf-437c-266ec1a0f31f,Male,asian,nonhispanic,Suffolk County,1952-02-22,,false,69,65 to 79
+120,1ed4864d-27c6-0205-9cb9-b8883686ab89,Male,black,nonhispanic,Middlesex County,1941-02-02,2020-08-29,true,79,65 to 79
+121,1f118c14-433b-b0ee-8771-fc8e2602af63,Female,white,nonhispanic,Middlesex County,1969-05-15,,false,52,50 to 64
+122,1f8598ca-dd7d-1faa-d085-cff43e34be62,Male,black,nonhispanic,Suffolk County,1930-02-09,,false,87,80 plus
+123,1f982a4d-c162-88d5-415b-fc4cab367c1b,Female,white,hispanic,Norfolk County,1925-06-01,2017-04-12,true,91,80 plus
+124,1fc70608-ecd7-a4a6-b003-fde15137d541,Female,white,hispanic,Suffolk County,1938-11-24,,false,83,80 plus
+125,1fe2ce44-c952-eccf-c2dd-c2e652fc64b4,Female,white,nonhispanic,Suffolk County,1927-09-12,,false,93,80 plus
+126,1fed4785-f1d2-c104-8334-0d11d5a435ba,Male,white,nonhispanic,Suffolk County,1941-12-20,,false,77,65 to 79
+127,204f8028-72f8-d6f8-761f-79ebf9f02311,Female,white,nonhispanic,Suffolk County,1923-02-14,,false,98,80 plus
+128,20a4bc24-6b69-2f5c-dc74-1df390cae25b,Male,asian,hispanic,Suffolk County,1933-12-16,,false,88,80 plus
+129,20f86dda-a492-2acc-63fb-2c361b0367ed,Female,white,hispanic,Suffolk County,1990-01-06,,false,31,18 to 34
+130,2129a358-dc89-5c48-c3f6-85b4cd636bc3,Male,white,nonhispanic,Norfolk County,1976-12-11,,false,41,35 to 49
+131,213cca85-3d61-1b76-5287-f1e0a40fb2a7,Male,white,nonhispanic,Norfolk County,1927-04-27,,false,94,80 plus
+132,2147f600-50e5-d6c8-ae1e-930dc97e0664,Male,hawaiian,nonhispanic,Suffolk County,1940-07-06,,false,81,80 plus
+133,217851b0-5f47-d376-18b9-0fe4ba77207e,Male,black,hispanic,Suffolk County,1954-03-06,,false,67,65 to 79
+134,218356e6-3937-01a9-bf69-4712a1e37880,Female,white,nonhispanic,Norfolk County,1931-05-04,,false,90,80 plus
+135,21b3c7aa-e88b-8dd3-140b-2d456563454e,Female,white,nonhispanic,Suffolk County,1929-10-25,,false,91,80 plus
+136,220bc4a2-c9cf-816f-ad5e-cb0f87263724,Male,white,nonhispanic,Suffolk County,1935-11-10,,false,84,80 plus
+137,2223bc37-a9d5-bd6d-c730-5bea627179d5,Male,asian,nonhispanic,Norfolk County,1958-02-16,,false,63,50 to 64
+138,227aed94-d7ed-200d-2c52-e51ed58156c4,Female,white,nonhispanic,Suffolk County,1945-07-31,,false,76,65 to 79
+139,229ce85d-1487-38af-738f-2efb401334c0,Female,white,nonhispanic,Suffolk County,1933-10-28,,false,82,80 plus
+140,229e0863-8c9e-52d0-d2b2-0d06968df07e,Male,asian,nonhispanic,Suffolk County,1988-11-13,,false,32,18 to 34
+141,23156a2b-6ae9-0046-f4a0-d8febd866416,Female,black,hispanic,Suffolk County,1975-06-27,,false,46,35 to 49
+142,231fea1e-4ab1-757c-4166-eb7bfd780007,Female,black,nonhispanic,Suffolk County,1924-01-23,,false,97,80 plus
+143,238ae918-f31e-2866-4dc5-de654dc5df20,Female,white,nonhispanic,Suffolk County,1991-10-01,,false,21,18 to 34
+144,23b4e525-5b25-0478-9986-f7e095ad23c5,Female,asian,hispanic,Suffolk County,1929-09-30,,false,90,80 plus
+145,23cdcb5d-969b-12a3-0d79-816a206c14a9,Male,white,hispanic,Suffolk County,1984-06-14,,false,36,35 to 49
+146,24524043-5b78-4bcb-24f5-008183d2bf95,Male,white,hispanic,Norfolk County,1986-03-31,,false,35,35 to 49
+147,2452ac97-2805-3d73-cb55-ae0bb6a0ddf5,Female,black,nonhispanic,Suffolk County,1965-09-12,,false,55,50 to 64
+148,2485bada-a5bd-8afe-ea7c-99cc827a9e57,Male,white,nonhispanic,Middlesex County,1968-08-05,,false,53,50 to 64
+149,248c730b-6c13-585e-326b-3d612c7ba850,Female,white,nonhispanic,Suffolk County,1955-12-13,,false,65,65 to 79
+150,24b0ed82-881c-f7f3-cc32-3ab2faabecbf,Male,white,hispanic,Suffolk County,1956-12-29,,false,64,50 to 64
+151,2528e44d-1ae3-9e78-01f8-3b8ac3d30b53,Female,black,nonhispanic,Suffolk County,1971-01-26,,false,49,35 to 49
+152,25369967-2190-01b9-ff98-d32525e3767b,Male,white,nonhispanic,Norfolk County,1966-10-20,,false,55,50 to 64
+153,253eb00a-14cd-d4f1-b253-9ab9d681ac55,Female,white,nonhispanic,Suffolk County,1927-12-28,,false,93,80 plus
+154,2580b322-651e-2381-4916-9186b5d86433,Male,white,nonhispanic,Suffolk County,1922-12-15,,false,92,80 plus
+155,2607919d-bfeb-acb1-9bf4-3716a460f970,Male,white,hispanic,Suffolk County,1922-05-31,2012-07-11,true,90,80 plus
+156,260bbd84-c268-4f95-8dae-daafec137187,Female,white,nonhispanic,Norfolk County,1937-08-25,,false,83,80 plus
+157,26136855-fd32-a9cf-17d6-5eebf49bb81a,Female,white,nonhispanic,Middlesex County,1930-07-24,,false,91,80 plus
+158,26a24d89-5f31-caf8-0904-94bf028cf3b9,Female,white,hispanic,Suffolk County,1949-02-27,,false,67,65 to 79
+159,26c008d3-cbe2-ff47-744d-cf2a82a480fc,Male,white,hispanic,Suffolk County,1966-04-04,,false,55,50 to 64
+160,26df26e6-6496-8375-ac92-09d65ed8165b,Female,white,nonhispanic,Suffolk County,1971-06-19,,false,45,35 to 49
+161,2719fc7b-15c7-b325-5cb9-958e47ee72a0,Male,white,nonhispanic,Suffolk County,1963-02-10,,false,58,50 to 64
+162,274d593d-6f24-3f40-29ce-7496d7c2bced,Male,white,nonhispanic,Suffolk County,1927-10-16,2016-07-17,true,88,80 plus
+163,27ba919a-3f7c-0c4f-31f8-56932ab1ad93,Female,white,nonhispanic,Middlesex County,1950-04-29,,false,71,65 to 79
+164,283af64b-5b12-f971-6129-f638491a4a5b,Male,white,nonhispanic,Suffolk County,1932-11-22,2017-09-07,true,84,80 plus
+165,28fb4473-1424-1fda-aa52-105bd7abaec3,Female,white,nonhispanic,Middlesex County,1954-10-04,,false,66,65 to 79
+166,29784b41-3c90-344a-9575-82823cf83347,Female,white,nonhispanic,Suffolk County,1953-12-04,,false,67,65 to 79
+167,297df74b-5a13-2583-b4c0-83a4bc131806,Male,white,nonhispanic,Suffolk County,1988-10-05,,false,33,18 to 34
+168,2999ffe8-ab8a-3afa-ab9e-aa40fa162e8c,Female,white,nonhispanic,Norfolk County,1939-09-08,,false,81,80 plus
+169,299f7173-b659-012b-8870-80fc44d059ad,Female,white,hispanic,Middlesex County,1984-10-05,,false,37,35 to 49
+170,29dfa5c2-9e82-f971-4ec0-13274b8d2700,Female,black,hispanic,Suffolk County,1960-08-20,,false,60,50 to 64
+171,2a1fdd2a-bd79-8e25-2ff4-9d60f48e6597,Female,other,nonhispanic,Suffolk County,1927-02-05,,false,94,80 plus
+172,2a7a94c5-3cd1-6394-8b70-1bf16194e550,Male,black,hispanic,Suffolk County,1984-10-29,,false,36,35 to 49
+173,2a7b693e-35e5-8f5a-2318-6ea990cdc5bb,Female,white,hispanic,Suffolk County,1932-09-12,2019-10-06,true,87,80 plus
+174,2a7c44d6-d786-a897-39a0-352e4d20f44f,Female,white,nonhispanic,Middlesex County,1935-01-21,,false,84,80 plus
+175,2aa3ac2a-88c6-3253-547d-6d8ed69790a3,Male,black,nonhispanic,Middlesex County,1933-09-12,,false,88,80 plus
+176,2adb98ef-76d9-8498-ada0-d006279f8d8e,Female,asian,nonhispanic,Suffolk County,1932-06-17,,false,81,80 plus
+177,2ae41957-7fa9-fe22-5835-59c56d0a1861,Female,white,nonhispanic,Suffolk County,1939-11-04,,false,82,80 plus
+178,2af76817-8b75-59b4-0678-bb3d5690f5a9,Female,asian,hispanic,Suffolk County,1964-07-19,,false,57,50 to 64
+179,2b12ef12-3dbb-7c36-5642-88c24407dfed,Female,white,nonhispanic,Suffolk County,1988-04-02,,false,32,18 to 34
+180,2b551657-ff45-aef8-b16e-fd0da9e331cd,Female,white,nonhispanic,Suffolk County,1957-01-14,,false,64,50 to 64
+181,2b789198-0c0c-fd84-3001-98d81f721295,Female,white,nonhispanic,Middlesex County,1980-02-11,,false,37,35 to 49
+182,2bbe538c-3a52-93d7-f68a-af7d2560e1a5,Female,black,hispanic,Suffolk County,1953-03-18,,false,68,65 to 79
+183,2bc0387b-9412-d275-00b0-bd3c215483e5,Female,asian,hispanic,Suffolk County,1946-02-01,,false,75,65 to 79
+184,2be14cbb-edfe-6a44-58fb-9754f52a5c15,Female,white,nonhispanic,Middlesex County,1926-08-05,2012-12-23,true,86,80 plus
+185,2c0acac5-9be4-cc1f-c31f-70b05e1390f9,Female,asian,nonhispanic,Suffolk County,1945-08-26,,false,72,65 to 79
+186,2ca3028c-9848-488e-03ee-ce3c2ce6563b,Female,white,nonhispanic,Suffolk County,1959-06-14,,false,62,50 to 64
+187,2d8fd2b9-e54b-42fd-05e9-58aa625eabeb,Male,white,nonhispanic,Middlesex County,1985-02-12,,false,36,35 to 49
+188,2daa6180-c38d-f9f1-1893-d0c0d40f57ce,Male,white,nonhispanic,Suffolk County,1938-07-21,,false,83,80 plus
+189,2dae7142-8892-cc88-cf5f-24868b0fbd75,Female,white,nonhispanic,Suffolk County,1966-12-30,,false,54,50 to 64
+190,2e3709a9-aa78-7c92-f642-efe40e4be1b1,Female,white,nonhispanic,Suffolk County,1959-11-09,,false,61,50 to 64
+191,2e5386f0-85c7-6a17-ed77-d8fcecb78b9d,Male,white,nonhispanic,Middlesex County,1925-11-20,2021-12-26,true,96,80 plus
+192,2f5231cb-2f6b-1bf8-203c-09cd308fb983,Male,white,hispanic,Suffolk County,1944-11-14,,false,76,65 to 79
+193,2f6c035b-a11d-9373-89af-0cb2195592d2,Female,white,nonhispanic,Norfolk County,1977-04-05,,false,44,35 to 49
+194,2fba7dea-4301-5e5d-e855-04e47ae148d9,Male,white,nonhispanic,Plymouth County,1981-10-29,,false,34,18 to 34
+195,3013a2e6-4d66-d9fe-3446-a681a0f90d10,Male,white,nonhispanic,Plymouth County,1963-05-08,,false,58,50 to 64
+196,30a71264-b2f8-fc1b-46fc-ff6ad37c8d13,Male,white,nonhispanic,Suffolk County,1936-05-25,,false,85,80 plus
+197,30de7fd4-ffab-b738-ba5b-cb630dad3d5c,Female,white,nonhispanic,Suffolk County,1924-04-13,,false,96,80 plus
+198,313d2627-15e7-c9a3-489b-dfaf1a8cf138,Male,white,nonhispanic,Suffolk County,1941-04-07,,false,80,80 plus
+199,319b5f97-a1ae-70f8-d17a-5b8dacbc9b67,Male,white,nonhispanic,Suffolk County,1929-12-30,,false,87,80 plus
+200,31d28b5d-a782-52ae-7b09-77c306369337,Male,asian,nonhispanic,Suffolk County,1931-12-15,,false,90,80 plus
+201,31e8222a-372c-279f-0155-2b188e653fa8,Male,white,hispanic,Suffolk County,1972-04-25,2018-06-05,true,46,35 to 49
+202,323fb295-2d77-8e1d-8288-8f263f60c4b9,Female,asian,nonhispanic,Middlesex County,1984-07-16,,false,32,18 to 34
+203,32c628f3-5fc3-2cdb-97e3-b1a6f8d28be8,Female,white,nonhispanic,Norfolk County,1936-11-08,2020-11-28,true,84,80 plus
+204,32c7b37e-7b91-49f2-e3ce-5974515804db,Male,white,nonhispanic,Middlesex County,1988-07-10,,false,33,18 to 34
+205,334ef90d-932c-005d-9714-543546cc7a93,Female,white,hispanic,Middlesex County,1982-10-19,,false,31,18 to 34
+206,33cb9b23-2cf0-28a0-6ad1-2d067022b7bc,Female,white,nonhispanic,Middlesex County,1982-09-10,,false,38,35 to 49
+207,33db95d3-8745-7a3b-ff41-ddfb29a9043e,Male,white,nonhispanic,Middlesex County,1924-12-18,,false,96,80 plus
+208,33e16189-91d6-c761-f105-12742c6e5d42,Female,white,nonhispanic,Suffolk County,1934-10-28,,false,87,80 plus
+209,33f31a4c-e818-d9cf-8ea8-7c0430884a9d,Male,white,hispanic,Suffolk County,1963-08-15,,false,58,50 to 64
+210,347aae44-7c6d-5deb-76af-4c8603a59fa1,Female,white,nonhispanic,Suffolk County,1926-11-18,,false,94,80 plus
+211,347e81ff-1c87-b2e2-cd87-6c3ee7c773c0,Male,black,nonhispanic,Suffolk County,1937-01-05,,false,84,80 plus
+212,3531d861-1f85-cdf8-63da-4a5b052410dd,Male,black,hispanic,Suffolk County,1935-06-25,2021-01-13,true,85,80 plus
+213,3555368f-95c4-4b24-c810-51a9befaf195,Female,white,nonhispanic,Suffolk County,1924-02-23,,false,96,80 plus
+214,3583d5d3-b197-8861-8628-c4426ca361fa,Male,white,nonhispanic,Plymouth County,1928-04-09,,false,93,80 plus
+215,3585571b-bf18-f747-7070-9b3f8767b7e0,Female,white,nonhispanic,Suffolk County,1944-10-01,,false,67,65 to 79
+216,358775ff-7a45-d881-7a3d-e26b06732f1a,Male,black,nonhispanic,Suffolk County,1964-03-15,,false,50,50 to 64
+217,36412d54-5a49-0dc6-5bab-3749c92f79d9,Male,white,nonhispanic,Suffolk County,1923-01-13,,false,98,80 plus
+218,36610533-fdd2-c855-a0c3-085bf30eebfc,Female,white,nonhispanic,Norfolk County,1980-02-28,,false,41,35 to 49
+219,3689e378-98f6-c3f4-dcb5-ff2128f65221,Male,black,hispanic,Suffolk County,1957-08-21,,false,63,50 to 64
+220,368c2123-8a56-2b9f-f0f4-fa88c47d2265,Female,white,nonhispanic,Middlesex County,1956-01-30,,false,61,50 to 64
+221,370fa5c5-3ef3-b549-600c-3fd4cee3b400,Female,white,nonhispanic,Norfolk County,1984-05-28,,false,37,35 to 49
+222,37448778-ee2f-f420-1dc0-cb6b5e147025,Male,white,nonhispanic,Norfolk County,1939-04-02,,false,82,80 plus
+223,379ec7a4-4c0e-79cd-7945-610f3185a866,Male,asian,nonhispanic,Suffolk County,1936-02-07,,false,83,80 plus
+224,37c534cb-af56-727f-b4ec-ba91f53b7f14,Male,asian,nonhispanic,Suffolk County,1972-06-10,,false,48,35 to 49
+225,381e16cd-86c8-d369-cd76-2dd9e0b5faf5,Male,white,nonhispanic,Suffolk County,1939-03-15,,false,82,80 plus
+226,3854c2ea-24a8-1aaa-9d17-3a5c09a10a58,Female,black,hispanic,Suffolk County,1980-11-12,,false,40,35 to 49
+227,38d06ba3-8410-0eb4-fbf8-d223e590bdee,Male,black,nonhispanic,Suffolk County,1928-03-20,2020-08-02,true,92,80 plus
+228,38f9b2af-728b-f4ea-7d45-1f6e21b027cf,Female,white,nonhispanic,Suffolk County,1951-03-01,,false,70,65 to 79
+229,3908f7b2-3cc0-e8cc-bf52-0678ee0d3346,Male,white,nonhispanic,Plymouth County,1959-06-08,,false,62,50 to 64
+230,394f3e43-784c-b938-adb6-4b69efd46bbf,Female,white,nonhispanic,Suffolk County,1984-11-13,,false,37,35 to 49
+231,395b49ba-e379-f851-10e4-607623e7599c,Female,white,nonhispanic,Suffolk County,1934-10-28,2019-02-12,true,84,80 plus
+232,3a1d301c-51c6-0b6d-4972-8ab5c69aefbb,Female,white,nonhispanic,Norfolk County,1976-05-26,,false,40,35 to 49
+233,3a760999-9273-f614-a31d-cb134cd40c31,Female,white,nonhispanic,Plymouth County,1958-05-08,,false,63,50 to 64
+234,3a8d5181-bb73-337d-f8cb-ea19f1c1b561,Female,white,nonhispanic,Suffolk County,1926-12-27,2021-01-22,true,94,80 plus
+235,3ae485ef-7db3-6ad4-5199-e315fafc1725,Male,white,nonhispanic,Norfolk County,1941-12-18,,false,73,65 to 79
+236,3b092a8e-8080-ff09-1f27-98d9f1cf9073,Male,white,nonhispanic,Suffolk County,1941-11-10,,false,80,80 plus
+237,3b46a0b7-0f34-9b9a-c319-ace4a1f58c0b,Male,white,nonhispanic,Suffolk County,1923-05-21,2021-01-04,true,97,80 plus
+238,3b66a28f-3d17-6260-d733-82b0951bb03d,Male,white,nonhispanic,Suffolk County,1931-07-05,,false,90,80 plus
+239,3b79fa50-ca23-b752-c292-9ba4cac97377,Male,white,nonhispanic,Middlesex County,1928-08-26,,false,93,80 plus
+240,3d17f121-e015-683b-df1e-21e1ddbaab9c,Female,black,hispanic,Suffolk County,1985-09-12,,false,35,35 to 49
+241,3de74169-7f67-9304-91d4-757e0f3a14d2,Male,white,nonhispanic,Suffolk County,1928-08-25,2017-02-04,true,88,80 plus
+242,3e439b99-10ce-4bdb-5b8c-624f5664fb07,Female,white,nonhispanic,Suffolk County,1987-10-23,,false,33,18 to 34
+243,3e834f22-c366-4385-cbee-c11e3feb329a,Male,white,nonhispanic,Suffolk County,1929-01-28,2018-10-31,true,89,80 plus
+244,3ed58986-6853-12d0-9c13-04b85de570d1,Male,black,nonhispanic,Suffolk County,1953-12-25,,false,67,65 to 79
+245,3f17d805-d276-efc9-d4bd-feaa3fd66db9,Male,black,nonhispanic,Suffolk County,1971-01-30,,false,50,50 to 64
+246,3f523789-55f3-bb31-2757-4803ca6a9c2a,Male,black,hispanic,Suffolk County,1935-01-16,,false,87,80 plus
+247,3fd1cb71-cb51-294b-3136-ee38563d2f72,Female,white,nonhispanic,Plymouth County,1973-11-17,,false,47,35 to 49
+248,3fe3c17f-bf2f-8f26-55db-d078949a8002,Male,white,nonhispanic,Suffolk County,1935-05-18,,false,86,80 plus
+249,40163e87-ac6c-2c36-deb8-871fa05e7bca,Male,white,nonhispanic,Suffolk County,1985-12-19,,false,35,35 to 49
+250,403539aa-e453-2c90-0f3f-622dac14ba78,Male,black,nonhispanic,Suffolk County,1981-10-08,,false,39,35 to 49
+251,407dce01-5c73-329d-36fb-ef8829f23a36,Female,native,nonhispanic,Suffolk County,1926-08-07,2019-03-22,true,92,80 plus
+252,4088b125-c5e6-5ec2-3162-8d26f5ef0878,Female,white,nonhispanic,Suffolk County,1976-08-18,,false,44,35 to 49
+253,40a35599-ab4e-7b04-2759-10e850f9a896,Female,white,hispanic,Suffolk County,1943-12-12,,false,78,65 to 79
+254,40d0788e-2542-4b99-317b-d04b738c7480,Male,white,nonhispanic,Plymouth County,1987-11-24,,false,33,18 to 34
+255,40f677b5-b9e8-13f1-df61-60a3003c93f9,Male,white,nonhispanic,Suffolk County,1935-01-20,,false,86,80 plus
+256,40fd8032-aff7-ec24-bffa-66a09cb2c77d,Female,white,hispanic,Norfolk County,1975-09-19,,false,46,35 to 49
+257,4111766b-a955-ebac-86d1-d208258bdb64,Male,white,nonhispanic,Norfolk County,1925-11-17,2015-07-29,true,89,80 plus
+258,414982b9-1a0b-1c7c-9dd1-00fca01a4ade,Female,white,hispanic,Suffolk County,1972-01-15,,false,50,50 to 64
+259,4154af3b-78c7-4458-f02f-b7505643dc97,Female,asian,hispanic,Suffolk County,1928-03-18,,false,93,80 plus
+260,4156dbc4-9dfc-5293-34d0-4a8506fa91fa,Male,white,nonhispanic,Suffolk County,1939-10-24,,false,81,80 plus
+261,415e1d82-d8cb-d7af-68a7-bf80c1faeee8,Male,black,nonhispanic,Suffolk County,1936-01-12,2019-09-23,true,83,80 plus
+262,4166c754-2e63-c55f-a959-874bc1b47366,Female,white,hispanic,Suffolk County,1944-09-12,,false,76,65 to 79
+263,41a6be0c-6388-3b28-daff-dc60e5d6d61b,Female,asian,nonhispanic,Suffolk County,1936-06-26,2021-01-05,true,84,80 plus
+264,41be6472-0a71-ef60-74f5-94601045eb15,Male,white,nonhispanic,Suffolk County,1950-12-23,2017-04-03,true,66,65 to 79
+265,41ec7178-075b-3b69-28f2-2f2ad64cdc88,Female,white,nonhispanic,Middlesex County,1977-01-02,,false,38,35 to 49
+266,421ea286-6406-86b7-c404-9ecba2eebe85,Female,white,nonhispanic,Suffolk County,1964-05-05,,false,56,50 to 64
+267,4247a05f-9fde-02c7-8fb8-97caeac6ec4b,Female,white,nonhispanic,Middlesex County,1929-01-06,,false,91,80 plus
+268,425eb47e-9025-e5b9-2690-42e32c167a8d,Male,white,nonhispanic,Plymouth County,1981-01-24,,false,40,35 to 49
+269,42d47ab6-c31b-2815-38c2-43cba1744dce,Female,white,nonhispanic,Norfolk County,1966-08-18,,false,55,50 to 64
+270,42db7d7c-cfce-053b-7177-b21b3e438ad6,Male,black,nonhispanic,Suffolk County,1938-02-26,,false,83,80 plus
+271,433fdc27-c391-c052-e67c-4dc639127c0d,Male,white,nonhispanic,Norfolk County,1974-01-30,,false,47,35 to 49
+272,4341bd2f-4e83-c6aa-aec3-42eb441dce2d,Male,white,hispanic,Suffolk County,1990-01-18,,false,31,18 to 34
+273,436a6472-8aff-5c2a-fe5c-a0ed1d4692f9,Female,white,nonhispanic,Middlesex County,1935-04-16,2021-01-19,true,85,80 plus
+274,43a51b6e-c5b6-7033-f39c-acf7a7be7eeb,Female,white,nonhispanic,Middlesex County,1977-05-16,,false,39,35 to 49
+275,43e50fdd-f126-eacc-0a77-55d6c20bdf71,Male,white,nonhispanic,Norfolk County,1988-04-13,,false,33,18 to 34
+276,442dc617-c7f2-0513-15cd-c35c4efdba73,Male,black,nonhispanic,Suffolk County,1923-07-24,,false,98,80 plus
+277,44a8958e-0db5-8b29-637a-c1af40b8e2e2,Male,white,hispanic,Suffolk County,1925-03-11,,false,96,80 plus
+278,44d8a50d-250d-092f-b58d-3292e3e24891,Male,hawaiian,nonhispanic,Suffolk County,1958-08-29,,false,63,50 to 64
+279,44f7e37c-273c-cf1b-4812-a64f0cf052ca,Female,asian,hispanic,Suffolk County,1933-05-15,,false,88,80 plus
+280,44ff035f-e479-9692-ce05-37d191aacbe0,Female,black,nonhispanic,Suffolk County,1943-09-14,,false,76,65 to 79
+281,45143d96-1165-e949-2c51-422c2df7c679,Female,white,nonhispanic,Norfolk County,1984-07-24,,false,37,35 to 49
+282,453d2d76-d5ed-50a1-91df-d709799e2d3b,Male,black,nonhispanic,Plymouth County,1934-12-24,,false,86,80 plus
+283,45b87421-394d-6654-4d81-6cb5b165e455,Female,black,nonhispanic,Suffolk County,1956-07-05,,false,65,65 to 79
+284,45e08730-8bbe-9e4b-f247-044600ee4b75,Female,white,nonhispanic,Plymouth County,1974-12-22,,false,46,35 to 49
+285,4624c1cc-f716-dda3-233f-2ba5bd8401ad,Male,white,nonhispanic,Suffolk County,1988-05-02,,false,31,18 to 34
+286,46d8a638-ea69-331f-8b8e-003addae311c,Female,asian,nonhispanic,Suffolk County,1958-04-07,,false,60,50 to 64
+287,46d8cf44-3ed3-c7b0-bca7-7f3ffd83b8df,Male,black,hispanic,Suffolk County,1936-06-11,2011-11-29,true,75,65 to 79
+288,47019c19-45f4-6d5d-b54a-34e61e8aa321,Female,white,nonhispanic,Suffolk County,1924-10-07,,false,96,80 plus
+289,470e7dd9-9788-57f6-ee81-1e9acb075c1c,Male,asian,nonhispanic,Suffolk County,1962-02-17,,false,59,50 to 64
+290,4753add3-97f2-4389-8f96-2ed778db45c5,Male,black,hispanic,Norfolk County,1973-01-06,,false,48,35 to 49
+291,48138f76-9337-3964-dafd-6574ebf12f30,Male,black,hispanic,Suffolk County,1975-04-29,,false,45,35 to 49
+292,481cc195-b1b2-d08d-990d-e6f588a619ea,Male,white,hispanic,Suffolk County,1929-06-02,,false,89,80 plus
+293,48388274-c84f-55c9-40d0-342a61980fc6,Female,other,nonhispanic,Norfolk County,1932-05-25,2014-10-19,true,82,80 plus
+294,48b3973f-fea1-1601-52e9-c6dbaf4bf550,Male,white,hispanic,Suffolk County,1938-02-26,,false,83,80 plus
+295,49bc1d54-ed70-7ec5-02cb-76c178292427,Male,white,nonhispanic,Suffolk County,1929-01-28,2013-05-14,true,84,80 plus
+296,49d8bda4-817c-fa83-35fa-fc76f3178f57,Male,white,nonhispanic,Suffolk County,1942-04-06,,false,78,65 to 79
+297,4aae2c97-0926-2095-ec40-a43ab2aaa9b9,Female,white,hispanic,Suffolk County,1971-08-26,,false,50,50 to 64
+298,4af27943-2726-fdbd-3db7-f7e52aead5e8,Male,black,nonhispanic,Suffolk County,1966-12-31,,false,55,50 to 64
+299,4aff5ff6-85b5-4253-5d00-b83a2ac90851,Male,asian,hispanic,Suffolk County,1946-09-12,,false,75,65 to 79
+300,4b809eb5-7473-e21e-fe9f-3684987d8654,Male,white,hispanic,Middlesex County,1960-02-20,,false,61,50 to 64
+301,4bea6e9f-cbbe-e6ce-3a61-3ef3aca43637,Female,white,nonhispanic,Suffolk County,1943-07-28,,false,77,65 to 79
+302,4c1a0408-1189-83df-4ae5-8d6311b97aea,Female,white,nonhispanic,Suffolk County,1970-04-16,,false,51,50 to 64
+303,4c25c278-f6f6-6992-c4d0-70fa62840f6f,Male,asian,hispanic,Norfolk County,1951-05-03,,false,69,65 to 79
+304,4c845125-220e-960e-03da-9189d4fd70bb,Male,black,nonhispanic,Suffolk County,1925-11-16,2014-01-13,true,88,80 plus
+305,4ca3cb7c-c647-4dd8-c152-232cefec81b6,Female,white,nonhispanic,Suffolk County,1928-11-04,2020-05-06,true,91,80 plus
+306,4cbfd66f-4b8a-2c2f-5307-a11f46f7bd0c,Male,white,nonhispanic,Middlesex County,1929-08-23,,false,90,80 plus
+307,4cc385a8-1c20-abbb-514e-b35936ac7c48,Male,black,nonhispanic,Norfolk County,1938-10-17,,false,83,80 plus
+308,4ccb1d0f-6861-58a2-dde4-983716f6349b,Male,black,nonhispanic,Suffolk County,1927-11-04,,false,94,80 plus
+309,4cff4d5b-1d38-817f-6af7-b1642c687b21,Male,white,nonhispanic,Middlesex County,1945-12-06,,false,76,65 to 79
+310,4d4b170a-87fe-5f0d-4711-32e6e2919e9e,Female,white,nonhispanic,Suffolk County,1945-04-25,,false,76,65 to 79
+311,4d4ec49d-094d-5c29-760c-84079953ef4b,Male,white,nonhispanic,Suffolk County,1943-11-24,,false,77,65 to 79
+312,4d55540d-c43d-e6e8-5364-ec2509df31e3,Female,white,nonhispanic,Suffolk County,1964-10-15,,false,57,50 to 64
+313,4dee598f-fd6b-6214-2175-c41c3307a43c,Male,white,hispanic,Plymouth County,1970-12-02,,false,50,50 to 64
+314,4e039b95-d4be-2869-acf9-9e5bdd8901fb,Female,white,hispanic,Suffolk County,1960-06-18,,false,60,50 to 64
+315,4e0d82d6-3f47-cf4e-c2c4-8b8096d43a4b,Male,white,nonhispanic,Plymouth County,1962-06-09,,false,57,50 to 64
+316,4eea0321-5c66-261e-a0cd-0813e19a995b,Male,white,nonhispanic,Suffolk County,1979-08-29,,false,42,35 to 49
+317,4f966eb8-d93f-fbfc-298e-8a90ebdeafbe,Female,black,nonhispanic,Suffolk County,1973-06-12,,false,48,35 to 49
+318,4fa333c9-2380-ecb9-f346-221c14eeb011,Male,black,hispanic,Suffolk County,1954-01-14,2020-11-15,true,66,65 to 79
+319,500acdfe-d563-b822-a725-66cf17d165ff,Female,white,nonhispanic,Suffolk County,1938-08-31,,false,82,80 plus
+320,505c4a44-212e-c4ea-5358-9d927e391b63,Male,white,hispanic,Suffolk County,1986-11-15,,false,31,18 to 34
+321,50723ad0-36ac-615b-14dc-ca93019aba6b,Female,white,hispanic,Suffolk County,1957-12-27,,false,64,50 to 64
+322,5072b706-d9ce-3364-49f8-f48662a19f57,Female,white,nonhispanic,Norfolk County,1973-10-28,,false,47,35 to 49
+323,509df6f0-3012-d067-317b-375ccaa8f3d9,Male,white,nonhispanic,Plymouth County,1928-09-24,,false,91,80 plus
+324,50f54835-c57f-537f-37fe-e59110b889cd,Female,white,nonhispanic,Norfolk County,1952-01-15,,false,68,65 to 79
+325,51068860-7e91-95ec-0214-0dc5abb284cd,Female,asian,nonhispanic,Suffolk County,1930-11-03,,false,90,80 plus
+326,51085ead-b5c8-2a98-9dab-6cbb3ec2208c,Male,white,nonhispanic,Norfolk County,1977-05-28,,false,44,35 to 49
+327,512ea0ee-ef07-fd6c-4cba-8318dc996075,Male,white,nonhispanic,Norfolk County,1969-02-10,,false,52,50 to 64
+328,513c979c-9234-7182-7b47-a20d4784f86f,Female,black,nonhispanic,Plymouth County,1968-09-15,,false,52,50 to 64
+329,515381f8-e24c-b579-8184-b868e6062dbe,Female,white,nonhispanic,Suffolk County,1959-07-04,,false,62,50 to 64
+330,5175fb3e-b250-7587-b9e4-ad7e9f3d1106,Female,white,nonhispanic,Norfolk County,1927-02-04,,false,94,80 plus
+331,521e998b-ff0e-767f-b0ee-2bdf1168d66c,Male,white,nonhispanic,Suffolk County,1943-04-18,,false,78,65 to 79
+332,5225f1fe-4646-8467-3a32-306b2512d0e2,Male,white,nonhispanic,Suffolk County,1985-03-22,,false,32,18 to 34
+333,5318b05b-9036-40da-db8e-275d4aa429d3,Male,white,nonhispanic,Suffolk County,1967-05-08,,false,44,35 to 49
+334,53464e50-0470-0a74-5fde-151a6275352c,Male,white,nonhispanic,Middlesex County,1933-05-23,2019-03-18,true,85,80 plus
+335,53859bba-1c60-f385-37d1-1140524ae455,Female,white,hispanic,Suffolk County,1935-10-16,,false,86,80 plus
+336,53a74f22-fdb4-ae9a-6ac4-79bad2126039,Female,white,nonhispanic,Plymouth County,1970-04-08,,false,47,35 to 49
+337,541d4473-a17c-c5f4-5213-285530580665,Male,black,nonhispanic,Suffolk County,1926-09-27,,false,94,80 plus
+338,5427845a-82ab-b6c9-e70b-aeb672ddd5d7,Female,white,nonhispanic,Suffolk County,1930-05-20,,false,91,80 plus
+339,54889029-0a1e-0b75-5980-1c091dd4bc0e,Female,white,nonhispanic,Suffolk County,1947-12-10,,false,74,65 to 79
+340,54fa6047-1c9b-160e-5de5-740e143b28fe,Female,white,nonhispanic,Suffolk County,1973-03-12,,false,48,35 to 49
+341,54fd7a2c-dfb3-9d9c-d678-b23b8dd6292b,Female,asian,nonhispanic,Norfolk County,1959-11-15,,false,61,50 to 64
+342,553f87ca-9a73-dc78-19dd-4cf92e84a4b5,Female,white,nonhispanic,Suffolk County,1979-12-25,,false,41,35 to 49
+343,556c6faa-5bd5-3893-e182-65490fb6f1bf,Female,white,nonhispanic,Middlesex County,1927-04-20,,false,93,80 plus
+344,55755f3f-ae6a-00fb-c58a-246074c8b798,Male,hawaiian,nonhispanic,Middlesex County,1966-11-09,,false,55,50 to 64
+345,55ae23ff-e1b5-2722-0304-85667b3dad8b,Female,white,nonhispanic,Suffolk County,1974-07-29,,false,47,35 to 49
+346,5605b66b-e92d-c16c-1b83-b8bf7040d51f,Female,white,nonhispanic,Norfolk County,1977-03-19,,false,43,35 to 49
+347,56355c60-1f3a-03ef-57d6-0d9ca841df12,Female,white,nonhispanic,Middlesex County,1976-04-04,,false,45,35 to 49
+348,56d82cb9-01fb-63bf-0ae4-5f2bdd236747,Male,white,nonhispanic,Suffolk County,1974-07-09,,false,46,35 to 49
+349,57b6f273-adff-e2af-89cd-9a2da1dcd108,Female,white,nonhispanic,Plymouth County,1961-06-05,,false,60,50 to 64
+350,57cca2cf-0a10-eca8-22ce-d924796b1b42,Male,native,nonhispanic,Suffolk County,1942-07-27,,false,78,65 to 79
+351,57e9bf0d-8231-61a8-7474-58568e0bc96c,Male,asian,nonhispanic,Suffolk County,1930-12-14,2012-01-22,true,81,80 plus
+352,587e7054-29d1-8d0e-a9d3-adc00db3441f,Female,white,nonhispanic,Suffolk County,1928-11-04,,false,93,80 plus
+353,5936f828-81d9-1a90-03b1-cfe49183dba8,Female,white,nonhispanic,Suffolk County,1942-05-18,,false,79,65 to 79
+354,5944783d-1a65-c137-4f42-d7806b66489d,Female,white,hispanic,Suffolk County,1963-11-20,,false,52,50 to 64
+355,5950001c-1150-8823-389d-050cf998e792,Female,white,nonhispanic,Suffolk County,1947-10-17,,false,69,65 to 79
+356,59814c0c-fdf8-c405-2007-83f9fa0bab85,Male,white,nonhispanic,Middlesex County,1930-09-07,2019-03-17,true,88,80 plus
+357,5995a611-8220-a5ed-7e0c-722c37675a2e,Female,white,nonhispanic,Suffolk County,1946-05-16,,false,73,65 to 79
+358,59dff29d-f177-6a8c-2693-c78f8e52995f,Male,white,nonhispanic,Middlesex County,1935-08-09,,false,86,80 plus
+359,59eaa628-f1d9-e83a-b0e0-708228fc3715,Male,white,hispanic,Suffolk County,1972-04-25,,false,49,35 to 49
+360,5a6a8021-4ba2-2ed5-9fb2-761a1278c259,Female,white,nonhispanic,Suffolk County,1968-05-16,,false,50,50 to 64
+361,5a7a3f23-4c4a-756a-2e31-56ea40b98fc9,Male,asian,nonhispanic,Suffolk County,1969-11-20,,false,47,35 to 49
+362,5b3b9db9-ce5d-71bf-9ee5-ea607c4172e8,Male,white,nonhispanic,Suffolk County,1983-03-18,,false,38,35 to 49
+363,5b4cf569-3ee7-14a6-1723-55d41bba2b9c,Male,white,nonhispanic,Middlesex County,1967-05-02,,false,52,50 to 64
+364,5bd6c434-6f51-6e53-4d0f-8d3889f377da,Female,asian,nonhispanic,Suffolk County,1931-12-18,,false,90,80 plus
+365,5c3cf44b-e880-80ba-aca8-447c7180892c,Female,white,hispanic,Suffolk County,1932-09-12,,false,89,80 plus
+366,5c99ac4b-faf9-a967-6911-ea7d5fe7507b,Male,white,hispanic,Suffolk County,1960-09-13,,false,61,50 to 64
+367,5d082cf5-b854-6cd7-e749-2678c96bec41,Male,white,nonhispanic,Suffolk County,1952-12-08,,false,69,65 to 79
+368,5d47b9ac-3f37-f400-1747-c6c6f92130aa,Male,white,nonhispanic,Suffolk County,1987-09-19,,false,34,18 to 34
+369,5da5d3a1-cce8-e185-8a00-938dfaa64363,Female,white,nonhispanic,Middlesex County,1926-08-27,,false,95,80 plus
+370,5da5fb30-bbf5-eb27-071a-b6318f846152,Female,white,nonhispanic,Suffolk County,1961-03-03,,false,60,50 to 64
+371,5dcb295d-92df-a147-ebcc-aa49b6262830,Male,white,nonhispanic,Norfolk County,1930-05-24,,false,91,80 plus
+372,5e055638-0dad-dfd5-005d-1e74b6fd29ac,Female,white,nonhispanic,Norfolk County,1933-09-02,,false,88,80 plus
+373,5e129b38-3d63-3692-2a53-c2b56f9d8af0,Female,white,hispanic,Suffolk County,1961-08-06,,false,60,50 to 64
+374,5e3d58dd-39d9-19df-3539-8d54d3c0e4d5,Male,white,nonhispanic,Suffolk County,1984-12-11,,false,36,35 to 49
+375,5f024943-8f1c-965c-6d1c-9099435fe657,Female,white,nonhispanic,Middlesex County,1947-04-25,,false,72,65 to 79
+376,5f49f1b4-19fd-6f0d-0863-de06544e7364,Female,white,nonhispanic,Suffolk County,1945-09-10,,false,75,65 to 79
+377,6026d397-cb69-4ccb-8df9-6c9cb9e4ac1d,Female,white,nonhispanic,Suffolk County,1944-01-21,,false,77,65 to 79
+378,6028f00f-dc23-ac7f-f688-fe9fb412095d,Male,white,nonhispanic,Suffolk County,1926-07-11,,false,95,80 plus
+379,6073c513-0c9f-e4ec-587d-0a0b3c4d48a5,Male,white,nonhispanic,Suffolk County,1945-04-28,,false,68,65 to 79
+380,60958cdd-f11d-8b47-436a-d9b73213469c,Male,white,nonhispanic,Suffolk County,1927-10-16,,false,85,80 plus
+381,609e985d-e60f-aec0-49bf-78fd9945151e,Male,white,nonhispanic,Norfolk County,1957-03-17,,false,63,50 to 64
+382,60d2ab2e-7598-d257-4bb8-8982f1ba7800,Female,white,nonhispanic,Suffolk County,1928-03-22,,false,88,80 plus
+383,60d2d35e-bd32-36df-b8e0-b64a3494f0e8,Male,black,nonhispanic,Suffolk County,1951-06-11,,false,69,65 to 79
+384,6104d672-bd0e-0f8b-603b-0cd60067beda,Male,white,nonhispanic,Suffolk County,1929-07-07,,false,92,80 plus
+385,61b98f06-958d-a2ad-6743-1457e337fcc5,Female,white,nonhispanic,Suffolk County,1958-11-12,,false,56,50 to 64
+386,624e6dad-69f7-1f89-ca0b-5f77d4415ada,Male,white,nonhispanic,Suffolk County,1931-04-10,2016-12-30,true,85,80 plus
+387,62f367e5-9661-4871-a6ed-b468c7d1f991,Female,white,nonhispanic,Suffolk County,1964-04-22,,false,57,50 to 64
+388,630e0faa-9d40-9d26-9b9a-6a4f6b1c120a,Female,black,nonhispanic,Suffolk County,1964-06-15,,false,57,50 to 64
+389,6312a5b7-fd30-81b7-3106-4250ab6010fa,Female,black,nonhispanic,Suffolk County,1950-12-26,,false,71,65 to 79
+390,635a0b60-3ec2-c060-e378-85b12c5b49c9,Female,white,nonhispanic,Suffolk County,1977-02-08,,false,37,35 to 49
+391,63dd8d79-f75f-a1b2-2d68-9a5840f469ce,Female,white,nonhispanic,Norfolk County,1982-03-02,,false,39,35 to 49
+392,63ebbeb6-3160-da00-76a3-11888839703a,Male,black,nonhispanic,Plymouth County,1925-05-10,2011-02-17,true,85,80 plus
+393,63f611e6-89cb-f3b8-c861-b074599c8c05,Male,white,nonhispanic,Suffolk County,1935-06-17,,false,81,80 plus
+394,6443e813-1b9b-620c-f7de-af77f9d02733,Male,asian,nonhispanic,Middlesex County,1932-10-14,,false,89,80 plus
+395,64903644-0d39-d9d1-b1d4-9da14ae1fe61,Male,white,nonhispanic,Suffolk County,1990-08-07,,false,31,18 to 34
+396,64e9bc14-d575-99a4-192b-514c00c0d660,Female,asian,nonhispanic,Norfolk County,1976-12-11,,false,40,35 to 49
+397,655bae4a-fce9-bb11-dd9a-c1e2ecccecef,Male,black,nonhispanic,Suffolk County,1971-03-31,,false,50,50 to 64
+398,6565ba0d-dc8e-a49b-2b27-fcd6f4706acd,Male,white,nonhispanic,Norfolk County,1923-11-10,,false,98,80 plus
+399,66024135-2cc9-0ee8-046d-3df3a62774da,Male,white,nonhispanic,Plymouth County,1981-09-26,,false,40,35 to 49
+400,6746a7c0-1335-90e8-5006-04378f138f46,Male,black,nonhispanic,Suffolk County,1979-06-16,,false,41,35 to 49
+401,67628117-f48c-435d-ff7e-f73463b0b169,Male,white,nonhispanic,Middlesex County,1964-07-01,,false,56,50 to 64
+402,676fc84c-dac1-b821-13f4-453ade195e19,Female,white,nonhispanic,Suffolk County,1979-09-17,,false,41,35 to 49
+403,68612f50-5e30-cfc6-afa3-056e6ec6b6f0,Male,white,nonhispanic,Norfolk County,1937-03-27,,false,84,80 plus
+404,687477c9-6993-9506-1f88-d490ba921f32,Male,black,nonhispanic,Suffolk County,1927-04-22,2017-04-27,true,90,80 plus
+405,6948196b-502e-3b25-db84-97da3bfe065e,Female,white,nonhispanic,Norfolk County,1957-10-14,,false,64,50 to 64
+406,69593e46-bac3-ecf0-a0cc-cc907ca5d6ff,Male,white,hispanic,Suffolk County,1935-02-15,,false,86,80 plus
+407,6961609b-1268-6292-9c09-90355f9e73a9,Male,white,nonhispanic,Middlesex County,1942-11-09,,false,78,65 to 79
+408,69790209-5130-7140-2f03-b1010b81f724,Female,white,nonhispanic,Norfolk County,1931-01-12,,false,90,80 plus
+409,6a1e509d-e141-cbb7-e321-3485a82517e1,Male,white,nonhispanic,Norfolk County,1975-01-24,,false,46,35 to 49
+410,6a377869-21cd-94d2-395d-155b999f4eac,Female,black,nonhispanic,Middlesex County,1953-05-03,,false,68,65 to 79
+411,6ab7c57f-d1cf-b955-e205-261c29a54219,Male,white,nonhispanic,Suffolk County,1946-03-06,,false,75,65 to 79
+412,6ae160e8-2a4a-b0d7-a3ed-3ce0da6c6843,Male,white,nonhispanic,Middlesex County,1965-08-19,,false,56,50 to 64
+413,6ae2b519-ebba-c1ab-5215-fd3ec73acb09,Female,white,nonhispanic,Suffolk County,1942-08-03,2021-10-17,true,79,65 to 79
+414,6b495db9-938d-ef65-ee0d-1d4224e77157,Male,white,nonhispanic,Suffolk County,1929-01-28,2014-01-14,true,84,80 plus
+415,6b6e8cda-703a-6a17-4943-b3bd1d709084,Male,white,nonhispanic,Suffolk County,1944-03-08,,false,77,65 to 79
+416,6b874229-4e70-557d-609b-305f79204bdf,Female,black,nonhispanic,Suffolk County,1925-08-10,2016-04-04,true,90,80 plus
+417,6bb75dff-1c16-69a0-5ce7-8569ffe75327,Male,black,nonhispanic,Suffolk County,1925-11-16,2018-05-27,true,92,80 plus
+418,6bded11b-a3c4-efd2-c8fc-e73efdf28b9a,Male,white,nonhispanic,Middlesex County,1941-02-18,2018-10-05,true,77,65 to 79
+419,6c019c93-ac9a-e532-df20-7426c541f057,Male,white,nonhispanic,Suffolk County,1967-10-22,,false,53,50 to 64
+420,6c1ae433-7df2-17c1-9ab3-ef1ddc86d0ed,Male,asian,nonhispanic,Middlesex County,1982-04-11,,false,37,35 to 49
+421,6c627601-f7ae-1488-def0-25b24e6fd94b,Male,white,nonhispanic,Norfolk County,1925-11-17,2014-02-14,true,88,80 plus
+422,6ca009be-ff5b-d2c7-e841-876157296c76,Female,white,hispanic,Suffolk County,1941-03-18,,false,80,80 plus
+423,6caff51c-a94b-11c1-5e8f-0e63d9dc4799,Female,white,nonhispanic,Plymouth County,1929-06-30,2014-07-19,true,85,80 plus
+424,6cecb0ba-554a-342b-2054-8470fe9a8556,Male,white,nonhispanic,Suffolk County,1965-05-07,,false,56,50 to 64
+425,6d285ea2-d91d-eaea-3203-7f9a7b430176,Female,white,nonhispanic,Plymouth County,1973-11-17,2018-02-18,true,44,35 to 49
+426,6db51ae5-7f86-5a14-1ff0-283bbd212f87,Male,white,nonhispanic,Middlesex County,1935-03-11,,false,82,80 plus
+427,6e34dcee-3c9e-8d2c-fe3e-6280c888fc9f,Female,white,nonhispanic,Suffolk County,1937-10-09,,false,81,80 plus
+428,6e5ae27c-8038-7988-e2c0-25a103f01bfa,Male,white,nonhispanic,Suffolk County,1940-02-19,,false,80,80 plus
+429,6e8e0498-187a-d038-c7af-716b12e70455,Female,black,hispanic,Suffolk County,1971-07-05,,false,50,50 to 64
+430,6f54d177-0d59-257b-8cd8-96d7c2254a04,Male,black,nonhispanic,Suffolk County,1929-07-05,,false,85,80 plus
+431,701481a6-6d01-4325-4ee4-2b985e642e7b,Female,white,nonhispanic,Suffolk County,1938-10-05,,false,83,80 plus
+432,7015216e-a987-963d-2dd3-afae2d18cb15,Female,white,hispanic,Suffolk County,1971-05-16,,false,50,50 to 64
+433,70338c50-5005-5031-95b1-0ef33f53b6d0,Female,white,nonhispanic,Norfolk County,1964-04-12,,false,57,50 to 64
+434,70e8be4c-7141-66e7-689b-107d851496fb,Female,native,nonhispanic,Suffolk County,1945-11-12,,false,76,65 to 79
+435,712e95dd-f313-39c7-1fc9-8463c15c105f,Male,white,hispanic,Suffolk County,1922-05-31,2013-08-29,true,91,80 plus
+436,71756e27-01e1-98b1-27a7-87420b64dc7b,Female,white,nonhispanic,Suffolk County,1974-10-03,,false,46,35 to 49
+437,71da4401-2034-80cb-d797-ad90cee5649e,Female,asian,nonhispanic,Middlesex County,1960-01-18,,false,61,50 to 64
+438,720560d4-51da-c38c-ee90-c15935278df1,Male,white,nonhispanic,Norfolk County,1972-06-27,,false,49,35 to 49
+439,72583e9e-f80d-eaa9-79b3-435afcd0270d,Male,white,nonhispanic,Suffolk County,1979-09-22,,false,41,35 to 49
+440,72815c45-098d-611f-64c6-34d112c34930,Male,white,nonhispanic,Middlesex County,1961-06-17,,false,60,50 to 64
+441,72998151-b924-f8fd-4c02-45a4cfbb73ed,Female,white,nonhispanic,Suffolk County,1941-09-27,,false,80,80 plus
+442,72ba1706-d583-967c-2975-e3d41f1b2e04,Female,black,hispanic,Suffolk County,1950-02-16,,false,71,65 to 79
+443,733678d5-4ba7-d464-4eda-b849e137a42c,Male,white,nonhispanic,Norfolk County,1981-02-17,,false,40,35 to 49
+444,73babadf-5b2b-fee7-189e-6f41ff213e01,Female,asian,nonhispanic,Suffolk County,1924-06-30,,false,97,80 plus
+445,7412b008-76f9-b713-c514-2a5d82e3b39e,Female,white,nonhispanic,Suffolk County,1954-03-27,2019-08-22,true,65,65 to 79
+446,74179ddd-f79d-d338-e371-41e7baa6eaa5,Male,white,nonhispanic,Norfolk County,1974-06-19,,false,46,35 to 49
+447,74cdca0e-2569-c4bd-c985-8feb258ea72a,Female,white,nonhispanic,Norfolk County,1964-09-16,,false,57,50 to 64
+448,74f91c28-2811-67b8-8828-201f0e125dd5,Male,black,nonhispanic,Suffolk County,1929-09-18,,false,91,80 plus
+449,7506d350-0f35-7c82-3b8a-d7aa80114352,Female,white,nonhispanic,Suffolk County,1942-05-18,2018-03-29,true,75,65 to 79
+450,751490aa-3a00-9fe9-ca41-7cfa0fd0f686,Male,white,nonhispanic,Middlesex County,1938-04-24,,false,83,80 plus
+451,75149ab2-354b-18bb-c4e8-26c3191c6b66,Male,black,nonhispanic,Suffolk County,1933-08-24,2019-10-28,true,86,80 plus
+452,75e63977-5881-0193-fbc5-ee9950779d13,Male,white,nonhispanic,Norfolk County,1966-04-18,,false,50,50 to 64
+453,75fd900f-3dee-222d-7d5a-3a5ec03b85f2,Female,white,nonhispanic,Norfolk County,1963-08-27,,false,57,50 to 64
+454,7651a46a-6a53-1c75-2e79-6b726356c6e2,Female,white,nonhispanic,Suffolk County,1945-12-13,,false,75,65 to 79
+455,7676cb10-eb50-f66e-bba0-ec06c4281e01,Female,white,nonhispanic,Suffolk County,1946-01-09,,false,75,65 to 79
+456,76fc84f9-dd3d-18d7-e8a9-6203c3172f8b,Female,white,nonhispanic,Suffolk County,1929-05-15,2013-11-12,true,84,80 plus
+457,770518e4-6133-648e-60c9-071eb2f0e2ce,Male,white,hispanic,Suffolk County,1928-12-25,2017-09-29,true,88,80 plus
+458,772961f8-03a3-9b6f-8dad-12a9a3b5e9a5,Male,white,nonhispanic,Suffolk County,1976-02-27,,false,45,35 to 49
+459,774d9246-5935-cb07-876a-ab106699ac21,Male,black,nonhispanic,Suffolk County,1951-04-04,,false,63,50 to 64
+460,778ba8e5-5f9b-31b7-e3b5-460a32c482b4,Female,white,nonhispanic,Suffolk County,1947-02-04,,false,74,65 to 79
+461,77b70fa9-0340-4592-aea8-ca7d439ed251,Male,white,hispanic,Suffolk County,1958-06-29,,false,63,50 to 64
+462,77dedc66-369c-bb18-940d-0db841255ef7,Male,black,hispanic,Suffolk County,1954-05-01,,false,66,65 to 79
+463,7811ad1e-3baf-5d00-6664-01c7396f67c9,Female,white,nonhispanic,Suffolk County,1989-02-15,,false,32,18 to 34
+464,787ffa08-33b8-3bac-1805-8d164ed52b88,Male,white,hispanic,Suffolk County,1928-03-28,2020-12-07,true,92,80 plus
+465,78979052-1a17-be9a-49b0-6dea844124da,Female,white,nonhispanic,Suffolk County,1946-06-06,,false,75,65 to 79
+466,789b7ac0-52e3-b624-87d3-08a865460d71,Male,white,hispanic,Suffolk County,1940-10-27,,false,80,80 plus
+467,78af5d1b-9e8a-3e1b-dbc5-ab09520896fa,Male,white,hispanic,Suffolk County,1969-12-30,,false,52,50 to 64
+468,792c626d-e342-87a3-2c20-2a0e318198ef,Female,white,nonhispanic,Suffolk County,1930-08-17,,false,90,80 plus
+469,795c2482-95b3-1fdc-05ba-49f205e9a3f0,Female,black,nonhispanic,Suffolk County,1987-05-18,,false,34,18 to 34
+470,79e6db0a-808a-5154-4490-54a2c7a10b45,Female,other,hispanic,Suffolk County,1956-07-09,,false,64,50 to 64
+471,79f82bae-1b4a-dd6a-58b3-7679fdfb7661,Male,white,nonhispanic,Norfolk County,1923-02-19,,false,98,80 plus
+472,7a956a5f-1ed6-bc2e-7fa2-f63052b29524,Male,white,nonhispanic,Middlesex County,1940-06-04,,false,79,65 to 79
+473,7aabb8a0-91a2-84e8-91f2-892cd9f0d3b8,Male,asian,nonhispanic,Middlesex County,1975-09-12,,false,44,35 to 49
+474,7ab5b05c-24ea-ac16-f94b-05f704f888dc,Male,white,nonhispanic,Suffolk County,1947-02-07,,false,74,65 to 79
+475,7ac9ddd0-1d38-ecf3-ba95-c5f0695cc6c0,Male,white,nonhispanic,Suffolk County,1955-01-26,,false,66,65 to 79
+476,7b1ef5a5-603f-67a4-e630-8e0a245f5e14,Male,white,nonhispanic,Middlesex County,1971-08-19,,false,50,50 to 64
+477,7b252795-9dab-ba2d-a431-45c85bb2b7b6,Male,white,nonhispanic,Suffolk County,1978-04-06,,false,43,35 to 49
+478,7b413bff-010c-161b-c7c2-11e16481e3a2,Male,white,nonhispanic,Suffolk County,1934-06-09,,false,81,80 plus
+479,7b460abc-2763-2608-57bd-034b48c4ceb7,Male,white,nonhispanic,Suffolk County,1969-05-06,,false,51,50 to 64
+480,7b8d225b-a721-4f61-fea9-f1e828f92cc4,Female,white,nonhispanic,Norfolk County,1930-10-12,2017-07-25,true,86,80 plus
+481,7b9258a3-2525-e24e-d5bf-4e1f25e96de8,Male,asian,nonhispanic,Suffolk County,1937-09-04,,false,77,65 to 79
+482,7b945a11-d840-a9d3-3421-8a0372d5ff9a,Female,white,nonhispanic,Plymouth County,1965-02-25,,false,54,50 to 64
+483,7bde0c43-9a52-1c09-09ec-6d601f253542,Male,asian,nonhispanic,Suffolk County,1953-11-23,,false,67,65 to 79
+484,7c1c8f58-7e2d-12cd-bcdf-e5bd5b4afebc,Female,hawaiian,hispanic,Suffolk County,1935-07-05,,false,86,80 plus
+485,7c2e1929-8a1a-939b-369b-b2a4bcb55595,Male,black,nonhispanic,Suffolk County,1930-10-14,,false,91,80 plus
+486,7c90399e-695a-d60a-1345-1742346a300c,Female,white,nonhispanic,Suffolk County,1991-04-09,,false,27,18 to 34
+487,7c96fd5c-ae3d-308a-a9ee-948ab47860f9,Female,white,nonhispanic,Suffolk County,1945-12-27,,false,76,65 to 79
+488,7d161e8a-faf5-361f-3d30-5a130df34dda,Female,white,nonhispanic,Middlesex County,1955-04-10,,false,66,65 to 79
+489,7dc160d1-5a1f-e4ff-3fe0-d2692cd600c2,Female,white,nonhispanic,Plymouth County,1967-09-06,,false,54,50 to 64
+490,7e02e5cb-07fe-af25-da5e-6b32b2340b4c,Female,white,nonhispanic,Suffolk County,1975-05-07,,false,46,35 to 49
+491,7ea6bcc8-754c-3186-a192-d7115497c7ec,Male,white,nonhispanic,Suffolk County,1962-12-05,,false,59,50 to 64
+492,7f0dc5c3-f35c-df5b-8564-95aa38b575d6,Female,white,nonhispanic,Norfolk County,1986-03-21,,false,35,35 to 49
+493,7f3c281d-50ec-5728-d46c-db6f5956f168,Female,white,nonhispanic,Suffolk County,1981-04-09,,false,40,35 to 49
+494,7f7d9d31-10a6-1bcf-2091-2f7a18229ade,Female,white,nonhispanic,Suffolk County,1932-09-07,,false,88,80 plus
+495,80012d6e-7932-90bd-6dff-d4ef75a1ccc3,Female,black,hispanic,Suffolk County,1988-08-17,,false,33,18 to 34
+496,80b118eb-6707-4908-ef04-e77742c6eaa2,Female,white,nonhispanic,Suffolk County,1935-11-03,,false,84,80 plus
+497,8123d076-0886-9007-e956-d5864aa121a7,Male,white,nonhispanic,Norfolk County,1958-06-04,,false,63,50 to 64
+498,814d792a-34dc-914b-d260-fe697866957a,Male,black,hispanic,Suffolk County,1935-03-04,,false,86,80 plus
+499,814f74d5-6a86-0d84-915d-ea8696834809,Male,black,nonhispanic,Suffolk County,1927-04-22,2011-12-08,true,84,80 plus
+500,817efce8-3d2a-48a1-6d79-8505d24df078,Male,white,nonhispanic,Suffolk County,1938-07-05,,false,83,80 plus
+501,820298f1-efb6-5c82-67c7-a4e6e7965493,Female,white,nonhispanic,Plymouth County,1963-01-20,,false,58,50 to 64
+502,823c6b40-9dbe-e463-310b-ea2b23b23b48,Male,white,nonhispanic,Middlesex County,1922-10-09,,false,98,80 plus
+503,8340c2ae-f210-e304-90b9-e33eddea77b5,Male,white,nonhispanic,Suffolk County,1987-05-13,,false,33,18 to 34
+504,83c110a9-19a4-2686-2783-bff4a5b79c96,Male,asian,nonhispanic,Suffolk County,1931-01-28,2014-02-11,true,83,80 plus
+505,83d1e9b6-facd-e50f-6efb-2bdf2bc80145,Male,white,hispanic,Suffolk County,1930-04-25,2016-04-09,true,85,80 plus
+506,84767053-d6e5-87a2-f0ff-5e6d05c0ab2b,Female,white,nonhispanic,Norfolk County,1955-01-05,,false,66,65 to 79
+507,84c0682f-dda5-35f3-4544-fb7678ca4df9,Male,black,hispanic,Suffolk County,1970-09-08,,false,51,50 to 64
+508,84c18563-b7cc-887b-23bd-ba8566a2b15a,Female,white,nonhispanic,Suffolk County,1960-10-11,,false,60,50 to 64
+509,85b9044a-d232-ff24-308f-d04f505139c8,Male,white,nonhispanic,Suffolk County,1990-07-05,,false,28,18 to 34
+510,85fa4579-42ef-8482-fc18-3ad094a10de2,Male,white,nonhispanic,Suffolk County,1932-07-11,,false,89,80 plus
+511,85fddafb-7c95-c2e6-c60a-20752ff0eb47,Female,white,nonhispanic,Norfolk County,1956-02-12,,false,65,65 to 79
+512,86023400-fc37-192e-2595-9912a765bf2e,Male,white,nonhispanic,Suffolk County,1949-04-23,,false,72,65 to 79
+513,86342b67-9b17-8d78-68de-897e77b01385,Female,hawaiian,nonhispanic,Norfolk County,1933-07-14,,false,88,80 plus
+514,864ba131-7eef-e964-f08d-fc22343b4185,Male,white,nonhispanic,Suffolk County,1940-10-13,,false,81,80 plus
+515,866dec23-533f-f010-2812-378c0578c8d5,Male,black,hispanic,Suffolk County,1985-03-05,,false,36,35 to 49
+516,86776df8-730c-c2af-850c-25339f0b1ed6,Male,white,nonhispanic,Suffolk County,1924-10-25,,false,89,80 plus
+517,86e36715-1b85-289d-83d3-790a7bcf51bd,Male,white,nonhispanic,Norfolk County,1980-04-01,,false,37,35 to 49
+518,87374663-719e-5bff-d89e-6543b6d4e809,Male,white,nonhispanic,Middlesex County,1948-04-05,2012-05-01,true,64,50 to 64
+519,8743c20d-1312-17ef-8eeb-17e7f2083061,Male,white,nonhispanic,Suffolk County,1924-08-31,,false,97,80 plus
+520,8769c00c-54aa-4ebf-6aba-8cf91502e88b,Female,white,hispanic,Suffolk County,1945-03-04,,false,76,65 to 79
+521,877fe19e-58ab-875f-e28f-44a8d99b3704,Male,black,hispanic,Suffolk County,1946-08-21,,false,75,65 to 79
+522,878ed63c-cd3f-bf84-15f6-e8d0cf8022a4,Female,black,nonhispanic,Suffolk County,1935-03-29,,false,85,80 plus
+523,885a2c8d-003f-788a-7096-274b8570c8d7,Female,black,nonhispanic,Middlesex County,1950-04-05,,false,62,50 to 64
+524,886b4027-9cd6-d8c8-9f04-d1ccd1023d59,Female,other,hispanic,Suffolk County,1969-01-26,,false,51,50 to 64
+525,8885aba5-afce-9e3b-0c1d-a684a347b5fb,Female,white,hispanic,Suffolk County,1976-01-22,,false,45,35 to 49
+526,88986fec-6364-262e-37d4-e20ceb511166,Male,white,nonhispanic,Middlesex County,1925-08-10,,false,96,80 plus
+527,88f5ad06-de02-0b16-98a4-8c5b4f581e88,Male,white,nonhispanic,Middlesex County,1924-06-11,,false,97,80 plus
+528,890a07a6-385d-8691-c6f8-ad07f5b8e4b8,Female,white,nonhispanic,Suffolk County,1963-05-01,,false,58,50 to 64
+529,89288edc-24f5-982d-83d9-a05e12d188a7,Male,black,nonhispanic,Suffolk County,1976-10-13,,false,44,35 to 49
+530,8947b128-12be-4a4a-5e08-6f60059a3341,Male,white,nonhispanic,Suffolk County,1958-03-21,,false,63,50 to 64
+531,895b5826-571e-0c37-c580-5453901ab7ec,Female,white,nonhispanic,Norfolk County,1926-11-10,,false,93,80 plus
+532,895ed9b4-ded5-6817-9da2-fb2d1cb2edb1,Male,white,nonhispanic,Suffolk County,1940-03-28,,false,80,80 plus
+533,89972856-786e-034e-415d-018438679ab0,Female,white,nonhispanic,Suffolk County,1928-11-04,2017-03-01,true,88,80 plus
+534,899fe4f6-22a0-3a63-e58b-ee2d8d280df3,Female,white,hispanic,Suffolk County,1952-06-28,,false,69,65 to 79
+535,8a4c3440-d18f-b5fb-6770-920eed368df2,Female,black,hispanic,Suffolk County,1928-01-12,,false,93,80 plus
+536,8a5687ea-5c21-8e3c-ed0c-4414979865aa,Male,white,nonhispanic,Suffolk County,1965-12-08,,false,55,50 to 64
+537,8a6defb8-8b23-dfc6-1c3b-d8a4f9c8f16d,Female,white,hispanic,Suffolk County,1980-01-05,,false,41,35 to 49
+538,8a72615e-cd5a-c700-7bdc-7608cb4280dc,Male,white,nonhispanic,Norfolk County,1960-03-25,,false,61,50 to 64
+539,8add119f-45d9-5195-01c3-327bc1803838,Male,asian,nonhispanic,Norfolk County,1991-02-24,,false,30,18 to 34
+540,8af05866-2ac3-7e24-603e-057e3e36cee9,Female,asian,nonhispanic,Suffolk County,1986-04-22,,false,34,18 to 34
+541,8af224c5-0b2a-50be-ed8b-10ca4c315aff,Male,white,hispanic,Suffolk County,1949-04-10,,false,71,65 to 79
+542,8b072645-9aae-9166-11e4-45e0e6bf7618,Female,white,hispanic,Suffolk County,1946-08-05,2012-02-02,true,65,65 to 79
+543,8b52237a-caae-9cd6-002b-5e3c343b1f00,Male,white,nonhispanic,Suffolk County,1956-07-18,,false,65,65 to 79
+544,8c7f48e0-ed63-8e5e-a7b1-f7f2e88f56b7,Female,black,nonhispanic,Suffolk County,1975-05-31,,false,46,35 to 49
+545,8c8b1ea1-917e-77ef-a82a-c024a11a4f12,Female,white,nonhispanic,Norfolk County,1989-03-16,,false,32,18 to 34
+546,8d1ee893-5f1b-bafc-9243-bc78df793343,Female,black,nonhispanic,Suffolk County,1925-08-10,2014-10-19,true,89,80 plus
+547,8d57a1ad-a587-2cff-3bc9-fa5a58289240,Male,white,hispanic,Suffolk County,1950-07-28,,false,71,65 to 79
+548,8d78a9e7-f3ed-39b6-c861-7930e4206d79,Female,white,nonhispanic,Suffolk County,1950-08-19,,false,70,65 to 79
+549,8dc7837e-65d3-a728-7fd6-cb1281847cb7,Female,white,nonhispanic,Norfolk County,1959-05-13,,false,60,50 to 64
+550,8e6b0a8e-a11d-c938-9bf8-499d8378db12,Male,white,hispanic,Suffolk County,1930-04-25,2021-05-04,true,91,80 plus
+551,8e8248f7-0d29-2206-a31e-ad831822f743,Female,white,nonhispanic,Suffolk County,1958-11-10,,false,62,50 to 64
+552,8e9650d1-788a-78f9-4a28-d08f7f95354a,Male,white,hispanic,Suffolk County,1928-12-25,,false,92,80 plus
+553,8eefc277-a191-d1cc-28eb-936e4ccef139,Male,white,nonhispanic,Suffolk County,1940-02-20,,false,81,80 plus
+554,8f4169a8-d4e9-5a4d-aa10-137af60e300e,Male,white,nonhispanic,Plymouth County,1970-09-17,,false,51,50 to 64
+555,8fe3348d-477f-541e-96df-bbe5b552104f,Female,black,nonhispanic,Suffolk County,1976-09-02,2014-11-27,true,38,35 to 49
+556,905d0433-9ca3-4883-cbd4-3df36fd5f1c6,Male,white,nonhispanic,Suffolk County,1939-10-18,2019-02-06,true,79,65 to 79
+557,909f9c85-85f2-3341-9d7f-4c35ef99f78e,Female,hawaiian,nonhispanic,Suffolk County,1924-07-23,,false,96,80 plus
+558,9107aa45-d481-a887-df1f-b1e6f66c8181,Female,white,nonhispanic,Suffolk County,1939-07-05,2021-03-08,true,81,80 plus
+559,91084719-3b53-6162-0a62-8079fd3f1031,Female,white,nonhispanic,Suffolk County,1980-11-29,,false,40,35 to 49
+560,919a019a-e169-73f2-28d8-106320e7c8dc,Female,white,nonhispanic,Plymouth County,1964-08-21,,false,57,50 to 64
+561,91d33e82-3b1b-9405-665c-a4f9bd6051a8,Female,black,hispanic,Norfolk County,1965-05-15,,false,56,50 to 64
+562,91eb9270-299b-8340-bfaa-f81b62d520d9,Male,white,nonhispanic,Suffolk County,1990-05-21,,false,31,18 to 34
+563,92390d09-7f82-3be6-c334-c4ecf6b5b0d1,Male,white,nonhispanic,Suffolk County,1936-07-21,2018-08-17,true,82,80 plus
+564,923ed3c8-5f84-fe2f-5400-358040e63248,Female,black,hispanic,Suffolk County,1923-09-22,,false,98,80 plus
+565,9279705f-2e5c-2792-ae20-7a77b5b04015,Female,white,nonhispanic,Norfolk County,1985-01-10,,false,36,35 to 49
+566,929dc38f-b15f-0397-ab0c-77b0190f2632,Female,black,nonhispanic,Suffolk County,1981-08-03,,false,40,35 to 49
+567,92b81954-19f4-79cf-11e5-cca9e471a524,Female,white,nonhispanic,Middlesex County,1937-12-25,,false,83,80 plus
+568,9377400d-3ac8-3bee-44de-4517fc236f03,Female,white,nonhispanic,Suffolk County,1991-01-05,,false,30,18 to 34
+569,93b6971a-86b0-5d2b-9831-8d11a2295988,Male,white,nonhispanic,Plymouth County,1984-12-28,,false,36,35 to 49
+570,93ccd840-7437-b0ab-ed34-3b55a83bc976,Male,black,hispanic,Suffolk County,1954-01-14,,false,68,65 to 79
+571,93d5095e-1179-cb73-87f9-131cbcf418a7,Male,white,nonhispanic,Suffolk County,1973-05-16,,false,46,35 to 49
+572,9417aa86-315d-a288-7ef5-80d70ad8d5fb,Male,black,nonhispanic,Suffolk County,1941-04-25,,false,80,80 plus
+573,943edc7c-ae38-1500-8545-69e9fbdac442,Male,white,hispanic,Suffolk County,1984-06-14,2013-10-27,true,29,18 to 34
+574,9496fd63-511e-37e4-a22d-15c52a8bebd0,Male,black,nonhispanic,Suffolk County,1936-01-12,2019-07-31,true,83,80 plus
+575,965fd42a-8f09-2bf6-d047-c6039e390c5e,Male,white,hispanic,Suffolk County,1967-06-14,,false,53,50 to 64
+576,96badead-f6a4-2a0b-6fa6-092a83e68c2f,Female,white,nonhispanic,Suffolk County,1975-11-14,,false,45,35 to 49
+577,96ddc459-c0e2-a963-d3b0-be051ee15819,Male,white,nonhispanic,Plymouth County,1966-11-11,,false,55,50 to 64
+578,96e27075-6c49-69e3-a2f1-9548d4f25e6b,Male,white,nonhispanic,Suffolk County,1981-05-22,,false,39,35 to 49
+579,96fce27e-2abf-c304-9a7c-c8e9dc9b6f67,Female,white,nonhispanic,Suffolk County,1987-10-26,,false,34,18 to 34
+580,975c7d5a-62c9-5d98-4dbb-6ce8f50b7d0d,Female,white,nonhispanic,Suffolk County,1947-05-13,,false,73,65 to 79
+581,975f5cd9-bcfa-ef48-6fa2-9e0ca870f177,Female,white,nonhispanic,Norfolk County,1930-09-20,2011-10-10,true,81,80 plus
+582,97c4cfee-e860-e908-1797-8da4dc241ec4,Female,white,nonhispanic,Norfolk County,1946-04-25,,false,74,65 to 79
+583,97f1818a-c70b-db16-3418-2c3c89196401,Female,white,hispanic,Suffolk County,1991-05-01,,false,30,18 to 34
+584,9816a4e0-01d6-29b7-5e94-b1fa1d2a77b3,Female,native,nonhispanic,Suffolk County,1926-08-07,2019-11-30,true,93,80 plus
+585,986ac052-c328-f97f-59a0-7ce571f4ce20,Female,hawaiian,nonhispanic,Suffolk County,1931-01-01,,false,91,80 plus
+586,98ecd9c7-d248-3a23-0486-5e9cf247cdff,Female,white,nonhispanic,Suffolk County,1990-02-06,,false,31,18 to 34
+587,98f271af-33d1-4c70-7020-50d0026b0766,Male,black,nonhispanic,Suffolk County,1936-01-12,,false,82,80 plus
+588,98fd0864-1d9e-2a75-4c89-f09e8dbfa195,Female,asian,nonhispanic,Suffolk County,1930-11-03,2020-12-09,true,90,80 plus
+589,9928fc0c-85b6-319d-f9cb-ab465c34bcdf,Male,asian,nonhispanic,Suffolk County,1936-02-07,2019-11-08,true,83,80 plus
+590,99c69605-c30c-1a8e-05f8-70ce9d849103,Male,black,hispanic,Suffolk County,1949-09-12,,false,72,65 to 79
+591,9a2538bc-9b43-6135-ed36-34c496cc0f32,Female,white,nonhispanic,Suffolk County,1926-12-27,2012-12-09,true,85,80 plus
+592,9a5b8764-35e9-5f79-22e5-d0602f339e1c,Male,asian,hispanic,Suffolk County,1943-09-30,2021-03-11,true,77,65 to 79
+593,9a942ecb-92a7-4bd2-444c-f99ceebe25d0,Female,white,nonhispanic,Norfolk County,1931-12-04,,false,82,80 plus
+594,9a94c800-6484-afe8-bd58-0c1b450ccf9f,Female,asian,nonhispanic,Suffolk County,1923-03-12,2018-05-01,true,95,80 plus
+595,9ab5c104-67a5-e236-184c-11eb28d0b61e,Male,white,hispanic,Suffolk County,1931-02-27,2018-04-06,true,87,80 plus
+596,9b3d58ee-569f-a72d-cbed-dde6610a9aad,Male,white,nonhispanic,Suffolk County,1986-11-14,,false,34,18 to 34
+597,9b639026-ccab-f2fb-f875-ba81d16c1220,Male,white,nonhispanic,Suffolk County,1931-09-05,,false,90,80 plus
+598,9b6a7d3e-3cf2-3c4a-029e-bc7f3d15ca20,Male,black,hispanic,Suffolk County,1931-08-26,,false,89,80 plus
+599,9b7cfa36-1dda-ce55-7c2a-a9a332a5777b,Male,black,nonhispanic,Plymouth County,1925-05-10,,false,90,80 plus
+600,9b874b88-a7a3-a286-ef29-ef9850d40ee3,Female,white,nonhispanic,Norfolk County,1973-10-28,2012-05-15,true,38,35 to 49
+601,9b8ae606-5059-b3a6-19c7-c812901898bb,Female,white,nonhispanic,Suffolk County,1927-04-16,,false,94,80 plus
+602,9b90e343-201b-b66c-15ed-31e4f0f18030,Female,white,nonhispanic,Norfolk County,1933-08-13,2021-01-27,true,87,80 plus
+603,9bb258bc-abcb-1473-22dd-be65c1c5ad23,Male,white,nonhispanic,Norfolk County,1934-06-06,,false,82,80 plus
+604,9bbce184-a96b-f83f-ba38-d8785dfdcf30,Female,white,nonhispanic,Suffolk County,1941-04-01,,false,73,65 to 79
+605,9bc313e0-1589-df7a-d765-51ca17ad7add,Male,hawaiian,nonhispanic,Suffolk County,1965-04-22,,false,56,50 to 64
+606,9bd29a67-4b5a-01b4-66b0-c0ebdb90ddcd,Female,black,nonhispanic,Suffolk County,1934-03-27,2017-04-10,true,83,80 plus
+607,9bf10773-1a6a-cec1-df97-711048d95e25,Male,black,nonhispanic,Norfolk County,1964-07-28,,false,56,50 to 64
+608,9c616fc0-00ea-249f-d073-1f3bb15d41fa,Female,white,nonhispanic,Suffolk County,1985-09-16,,false,35,35 to 49
+609,9c6aefb0-95b9-2c2c-7755-19f8bd594d2e,Female,white,nonhispanic,Suffolk County,1942-08-03,,false,78,65 to 79
+610,9d62b12c-091d-cc9b-d609-5c90223bc963,Male,white,nonhispanic,Norfolk County,1963-09-24,,false,57,50 to 64
+611,9db0dbf8-264b-e2c2-e729-38b54c302b26,Male,white,nonhispanic,Suffolk County,1950-12-23,,false,70,65 to 79
+612,9e3bbe3c-618b-bca0-16dc-aa4eb3c7aa0e,Male,white,hispanic,Middlesex County,1926-07-19,,false,94,80 plus
+613,9eb99e6f-21e9-c2dc-835f-13c6a53f9a16,Female,white,nonhispanic,Suffolk County,1982-08-09,,false,39,35 to 49
+614,9f021233-d200-606b-2bb3-3b8761424ac2,Female,native,hispanic,Suffolk County,1966-11-21,,false,55,50 to 64
+615,9f064bb4-42f4-fbf6-34ea-2b4cefd8023b,Male,white,nonhispanic,Norfolk County,1988-09-12,,false,32,18 to 34
+616,9f51b7a3-7ce7-9e9f-113d-c021cac67c38,Female,white,nonhispanic,Suffolk County,1931-06-22,,false,82,80 plus
+617,9f6ca4ff-8cbe-eb2e-0eb9-3813883ac0b8,Male,asian,nonhispanic,Suffolk County,1930-12-14,,false,91,80 plus
+618,9f97cbd6-59a0-3d07-c6ff-14e3b4b4fb4b,Male,black,nonhispanic,Suffolk County,1954-04-14,,false,62,50 to 64
+619,9fd941d1-a6a1-a223-c359-757c37d5eae6,Female,other,nonhispanic,Suffolk County,1927-02-05,2018-05-24,true,91,80 plus
+620,9fe84837-0719-ab5e-c410-7c91a186caf6,Female,asian,nonhispanic,Suffolk County,1930-11-03,2013-04-29,true,82,80 plus
+621,9ff889c1-9f35-8e07-db4f-bb361dceb988,Male,white,nonhispanic,Suffolk County,1979-09-20,,false,40,35 to 49
+622,a00b9627-98b5-1f4c-b014-5793702cc75e,Female,white,hispanic,Suffolk County,1948-11-10,,false,72,65 to 79
+623,a093d314-f2b8-be7e-e20b-1a9229aedd7c,Female,black,nonhispanic,Norfolk County,1959-11-24,,false,61,50 to 64
+624,a0bd2490-4ca6-1205-c7e0-a2d7ae2c2b49,Male,white,nonhispanic,Suffolk County,1969-12-27,,false,51,50 to 64
+625,a0d9ed6a-c0c7-e7d8-e31a-866728978f1f,Female,white,hispanic,Suffolk County,1976-08-01,,false,45,35 to 49
+626,a12541db-140e-8189-070c-dc9f4815f40f,Female,white,nonhispanic,Norfolk County,1929-10-29,,false,91,80 plus
+627,a174097b-11ea-96c5-97ce-706e648954d6,Female,white,nonhispanic,Suffolk County,1971-05-10,,false,50,50 to 64
+628,a1a14aea-af43-1eec-bb7b-e7ca6ebc569b,Male,white,nonhispanic,Suffolk County,1958-03-25,,false,63,50 to 64
+629,a24c03cc-0760-bdaa-659b-ec1f5c3bf614,Female,white,hispanic,Norfolk County,1954-07-17,,false,67,65 to 79
+630,a2b011b1-ca0a-69fa-6906-6c06ad18376a,Male,white,nonhispanic,Suffolk County,1944-06-22,,false,77,65 to 79
+631,a300a304-9b4c-c4c8-696f-376bb78b3663,Male,white,nonhispanic,Suffolk County,1951-09-18,,false,68,65 to 79
+632,a31f5105-476f-b129-fb9a-514cf45a34ac,Male,black,nonhispanic,Suffolk County,1925-08-12,,false,96,80 plus
+633,a3e1bec5-f777-83cc-d0b9-a7259063617f,Male,black,nonhispanic,Suffolk County,1941-08-31,,false,80,80 plus
+634,a40ec84a-0f89-f0e7-dfe1-0a3ad3e0f1f6,Male,white,hispanic,Suffolk County,1939-09-23,,false,81,80 plus
+635,a4a2651e-827a-93b4-c6ad-2353e962870e,Male,white,hispanic,Suffolk County,1967-02-02,,false,47,35 to 49
+636,a4f6f1be-369c-7ef8-8258-bddecd3af1b4,Female,white,nonhispanic,Norfolk County,1978-05-27,,false,43,35 to 49
+637,a59dbbd5-98e9-d341-9ed2-c01010910165,Male,white,nonhispanic,Plymouth County,1955-10-11,,false,61,50 to 64
+638,a5e0f9bb-e087-fbbf-6ae8-3ed8ccb67918,Male,white,nonhispanic,Suffolk County,1991-04-21,,false,29,18 to 34
+639,a5e48272-0527-5afe-cba0-ef2e3ab31e66,Male,white,hispanic,Suffolk County,1973-09-01,,false,41,35 to 49
+640,a611d4f8-d8de-92cc-590b-28be71434d0d,Male,asian,hispanic,Suffolk County,1940-04-10,,false,78,65 to 79
+641,a650b006-e5f9-805f-6135-4badabff3287,Male,white,nonhispanic,Suffolk County,1940-01-01,,false,81,80 plus
+642,a6997da1-705f-96f8-909b-c421ad97f928,Male,white,nonhispanic,Norfolk County,1967-11-21,,false,44,35 to 49
+643,a6a5b35e-7f94-770c-9438-ea84c340ce00,Female,black,hispanic,Suffolk County,1960-12-19,,false,52,50 to 64
+644,a6d6f3e9-6fe5-26f7-3f67-39a5f06c1743,Male,black,nonhispanic,Suffolk County,1933-08-24,2019-08-28,true,86,80 plus
+645,a6dc36b3-0ac3-48b1-3088-707e8871a914,Male,black,hispanic,Suffolk County,1922-08-12,2018-05-05,true,95,80 plus
+646,a6edb3a5-9e0c-380d-b42e-6b98720ee617,Male,asian,nonhispanic,Suffolk County,1961-01-04,,false,61,50 to 64
+647,a71dfd96-20a5-1382-b747-7ece9bf77297,Male,black,hispanic,Suffolk County,1966-01-05,,false,52,50 to 64
+648,a733bbc1-cbdf-992f-f1b7-bd230028fc4f,Male,white,nonhispanic,Suffolk County,1941-02-27,,false,80,80 plus
+649,a7426d06-9c0a-f05b-c9da-63eefb5c3bd3,Female,white,nonhispanic,Suffolk County,1977-01-10,2021-01-02,true,43,35 to 49
+650,a74f1065-3d40-3806-48b1-53d1a8ec72a0,Male,white,nonhispanic,Norfolk County,1925-11-17,2018-12-17,true,93,80 plus
+651,a7c2465f-ff3b-6b6e-60dc-888a8f281439,Female,white,nonhispanic,Suffolk County,1947-07-07,,false,74,65 to 79
+652,a7e9f7e3-756f-a616-0ca2-e7386e3b1719,Male,white,nonhispanic,Suffolk County,1928-11-23,,false,92,80 plus
+653,a80b1160-93f0-db7e-9f23-04ea6fdddfaf,Male,white,nonhispanic,Middlesex County,1928-07-03,2014-07-29,true,86,80 plus
+654,a85e7f90-7602-753f-21a2-9198eb8fef89,Female,white,nonhispanic,Suffolk County,1926-11-23,2012-12-29,true,86,80 plus
+655,a8cac900-0913-c0d6-e0b9-b5d41976006b,Female,white,nonhispanic,Norfolk County,1924-01-13,,false,97,80 plus
+656,a8ceba15-ef47-da92-253d-185853ff6c34,Female,white,hispanic,Suffolk County,1971-10-27,2021-03-26,true,49,35 to 49
+657,a8d4b669-31b0-dbf8-74b1-0096127d91d3,Male,white,hispanic,Suffolk County,1940-04-01,,false,81,80 plus
+658,a8f1e6a4-9c0b-68ab-35a8-c511661d51d8,Male,white,nonhispanic,Suffolk County,1982-08-19,,false,39,35 to 49
+659,a920948a-7a64-e642-44b8-605ebcef09b1,Male,white,hispanic,Suffolk County,1932-03-06,,false,89,80 plus
+660,a94a4742-edeb-5e5d-07a8-89f94aca722c,Male,white,nonhispanic,Middlesex County,1932-03-23,,false,89,80 plus
+661,a950f10e-c0e0-5b7f-14d7-5e750044ccec,Female,asian,nonhispanic,Suffolk County,1936-06-26,,false,84,80 plus
+662,a96d5031-46d5-e3f6-ec67-81f8edd48aa8,Female,asian,nonhispanic,Suffolk County,1963-03-09,,false,58,50 to 64
+663,a9af1131-7f48-abd9-7d12-69fe4eb769a2,Male,black,hispanic,Suffolk County,1975-07-27,,false,44,35 to 49
+664,a9b52316-d4dc-285b-26c0-77e93ff6c8f3,Male,white,nonhispanic,Suffolk County,1934-01-05,,false,87,80 plus
+665,aabf3963-198e-6835-dce9-c1be2764097b,Female,black,nonhispanic,Norfolk County,1925-01-15,,false,96,80 plus
+666,ab3fd21f-2823-04a5-a4ce-5311023199e1,Male,asian,nonhispanic,Middlesex County,1936-11-01,,false,85,80 plus
+667,abda5895-770d-4851-b0dc-d83478638a8c,Male,black,nonhispanic,Suffolk County,1969-01-11,,false,52,50 to 64
+668,ac02d86d-bf74-382d-1718-2b24132d5ab1,Male,black,nonhispanic,Suffolk County,1977-01-30,,false,42,35 to 49
+669,ac08cec0-b9dc-2f87-78af-04d0c603427b,Male,white,nonhispanic,Suffolk County,1952-02-25,,false,69,65 to 79
+670,ac2e29a3-af9c-4bcd-1b34-b11d145b220a,Female,white,hispanic,Suffolk County,1946-08-05,,false,66,65 to 79
+671,ac37d304-7eaf-6e1e-9267-0043892b88f1,Male,white,nonhispanic,Suffolk County,1957-01-19,,false,64,50 to 64
+672,aca97085-7ada-bd68-c4c4-662f84229192,Female,white,nonhispanic,Suffolk County,1943-07-03,,false,78,65 to 79
+673,ad0b7dac-2dfe-dc89-5bdd-ad24e5dca41c,Male,asian,nonhispanic,Suffolk County,1973-04-19,,false,48,35 to 49
+674,adc39fae-f5c1-a541-f6b6-32cd5ecde637,Female,white,nonhispanic,Suffolk County,1952-11-12,,false,68,65 to 79
+675,ae09e4d4-cf26-29db-fe4d-8f4fa2738e69,Male,other,nonhispanic,Suffolk County,1969-07-12,,false,52,50 to 64
+676,ae58c431-5ed8-6e3b-7a36-3aba32dafd79,Male,black,nonhispanic,Suffolk County,1936-01-12,2016-10-03,true,80,80 plus
+677,af7ca880-2707-c0de-3ccd-ae9319f9e6f3,Male,white,nonhispanic,Middlesex County,1925-11-20,,false,95,80 plus
+678,afd5531f-cd97-82da-a305-ebe9a0847298,Male,white,nonhispanic,Norfolk County,1976-05-18,,false,42,35 to 49
+679,affa7bf1-f4fc-d3f7-747c-db8f32d105cf,Male,white,nonhispanic,Suffolk County,1933-05-08,,false,79,65 to 79
+680,b026393d-260d-38be-f572-daddd70d16ce,Male,black,nonhispanic,Suffolk County,1986-08-13,,false,34,18 to 34
+681,b02dee58-c356-b1d9-5116-e719fa43e484,Female,white,nonhispanic,Middlesex County,1935-04-16,,false,86,80 plus
+682,b0631dd8-4549-afe5-0c03-3adbcde37e8c,Female,white,nonhispanic,Plymouth County,1969-02-17,,false,52,50 to 64
+683,b0c95bfd-adc4-8910-a75d-e208879c975d,Male,white,nonhispanic,Suffolk County,1935-02-03,,false,86,80 plus
+684,b0d73413-9b99-241f-dea2-f82f4e63cf32,Female,white,nonhispanic,Suffolk County,1941-06-19,,false,75,65 to 79
+685,b1718eb9-d687-b7f6-d6a3-ed99fb61d3f8,Female,white,nonhispanic,Norfolk County,1991-10-04,,false,30,18 to 34
+686,b17ffd11-c8c2-28aa-0c26-8ddc6bc5957d,Female,black,nonhispanic,Suffolk County,1926-05-28,,false,95,80 plus
+687,b190fd1c-295d-b2de-7844-f1836f081dc0,Female,black,hispanic,Suffolk County,1991-08-03,,false,30,18 to 34
+688,b1c5cbc4-4bf4-ef9b-1507-8a87d3c8f10d,Female,white,nonhispanic,Middlesex County,1922-12-06,,false,98,80 plus
+689,b266d042-1a7c-4092-c0bf-61ab38367cd7,Female,white,hispanic,Suffolk County,1968-05-21,,false,53,50 to 64
+690,b2b5f8d2-9ba8-f517-5ce5-3f246a0eee52,Male,white,nonhispanic,Plymouth County,1922-04-15,,false,98,80 plus
+691,b3083332-bec7-215e-ae25-fcb2ee8d47e1,Male,white,nonhispanic,Plymouth County,1962-11-25,,false,58,50 to 64
+692,b3089b6e-7e37-1385-3bb9-566694b36c1b,Male,white,nonhispanic,Middlesex County,1951-04-12,,false,61,50 to 64
+693,b39fb52a-284f-6c91-1b8b-690b2a2373a5,Female,white,nonhispanic,Norfolk County,1928-03-03,,false,93,80 plus
+694,b4671e80-7e87-9260-ca31-6a9397d465d1,Male,white,hispanic,Suffolk County,1925-02-09,,false,96,80 plus
+695,b4ab9ab3-f52a-751e-a990-3bd5654d5870,Male,native,nonhispanic,Suffolk County,1935-02-20,,false,86,80 plus
+696,b4e889a7-1cee-7e64-4372-955d05d73196,Female,white,nonhispanic,Suffolk County,1947-03-30,,false,74,65 to 79
+697,b4ee06c2-e92b-e8e5-faf0-06d27a030aa8,Male,white,nonhispanic,Suffolk County,1930-10-31,,false,91,80 plus
+698,b567e856-a258-ce72-6805-35a0d7c8c3fe,Male,white,nonhispanic,Norfolk County,1975-12-30,,false,45,35 to 49
+699,b57e24a2-2e48-12f9-3293-c88745cfdc3f,Female,asian,nonhispanic,Middlesex County,1941-04-28,,false,76,65 to 79
+700,b5989ff6-65d3-3ec8-8215-8c13f84e4251,Female,white,hispanic,Norfolk County,1938-07-14,,false,82,80 plus
+701,b5d13571-5fde-5eaa-4313-7f079d92e6aa,Female,white,nonhispanic,Norfolk County,1936-11-08,,false,83,80 plus
+702,b6633ebf-174a-d0ed-d917-d8289127b1be,Male,white,nonhispanic,Suffolk County,1926-07-14,2016-11-06,true,90,80 plus
+703,b6cb264f-2268-2b6c-b2ff-a395c59227b9,Female,white,nonhispanic,Suffolk County,1927-03-05,,false,94,80 plus
+704,b7030cea-cd53-4db0-55d0-9b30750f2192,Male,white,nonhispanic,Suffolk County,1951-03-24,,false,70,65 to 79
+705,b75ba423-6f0a-49ac-1c45-3a7a240eb54a,Male,white,nonhispanic,Suffolk County,1926-11-20,,false,94,80 plus
+706,b773d988-d066-7581-8d75-21fb1858d62d,Female,black,nonhispanic,Suffolk County,1974-01-20,,false,47,35 to 49
+707,b7f1666b-b956-5be0-1930-5680e566d886,Male,hawaiian,nonhispanic,Suffolk County,1940-09-11,,false,80,80 plus
+708,b82c64b8-bb33-fb3a-e9dc-cb2e22137f43,Female,white,nonhispanic,Norfolk County,1937-03-02,2018-09-25,true,81,80 plus
+709,b84b1407-5d97-aaa2-05a3-07759963e615,Female,white,nonhispanic,Norfolk County,1959-07-28,,false,61,50 to 64
+710,b872afc6-7174-ffe8-66d7-a2882f98c66f,Male,white,hispanic,Suffolk County,1925-02-09,2013-06-10,true,88,80 plus
+711,b8a166f7-6866-0abc-2499-b63df9fc6623,Female,asian,hispanic,Middlesex County,1939-06-02,,false,80,80 plus
+712,b8a9622a-c154-1fda-dd3f-f28062d11527,Female,black,nonhispanic,Suffolk County,1989-07-14,,false,31,18 to 34
+713,b8b74dd9-cda7-ef0c-fa41-11370e3e1c71,Female,white,nonhispanic,Suffolk County,1968-07-17,,false,51,50 to 64
+714,b8e39f41-bde3-70ce-4ebf-01b1e13bbb53,Female,white,nonhispanic,Norfolk County,1928-02-25,,false,93,80 plus
+715,b8f2c8b3-01fd-540b-ac25-c59713ac8be1,Female,white,nonhispanic,Suffolk County,1973-01-24,,false,48,35 to 49
+716,b9516761-8142-21ea-7606-90e6379b6b3b,Female,white,nonhispanic,Norfolk County,1961-03-30,,false,60,50 to 64
+717,ba4bf7b5-3abd-0a13-1886-c265251ff7d3,Female,asian,nonhispanic,Suffolk County,1968-01-08,,false,53,50 to 64
+718,ba92a12a-97e2-59d1-3b8f-93767b92707b,Female,white,nonhispanic,Suffolk County,1967-07-21,,false,50,50 to 64
+719,baa39410-c7b5-2f3a-76e9-8cb74f1fff82,Female,white,hispanic,Suffolk County,1979-10-28,,false,37,35 to 49
+720,bb734572-25d6-0570-d009-61db909b44da,Male,white,nonhispanic,Suffolk County,1945-03-24,,false,76,65 to 79
+721,bb7d18c9-0765-63d5-f8b0-1199023c5e76,Male,black,nonhispanic,Suffolk County,1952-04-01,,false,69,65 to 79
+722,bb83e0bb-faa4-a1f8-e7b4-ca32347e2ca2,Female,black,nonhispanic,Middlesex County,1933-11-25,,false,85,80 plus
+723,bb9e2b36-bb5f-eda2-f1ae-f2c74a225272,Female,white,nonhispanic,Suffolk County,1959-11-28,,false,61,50 to 64
+724,bc00349c-53a2-0851-77ab-60164bec8202,Female,black,nonhispanic,Suffolk County,1946-06-22,,false,75,65 to 79
+725,bc4bc1c7-5887-80a6-383b-16dd61054474,Female,white,nonhispanic,Plymouth County,1986-12-25,,false,34,18 to 34
+726,bc9d59c3-0a30-6e3b-f47d-022e4f03c8de,Male,white,nonhispanic,Suffolk County,1929-10-14,2013-06-02,true,83,80 plus
+727,bcae4aac-8473-01c4-8ce9-ac5245674dbb,Female,white,nonhispanic,Essex County,1945-06-22,2013-07-25,true,68,65 to 79
+728,bce69c8f-e46e-093f-f238-4e190649a1cb,Female,black,hispanic,Suffolk County,1959-02-24,,false,62,50 to 64
+729,bd06b837-73f9-36df-27ca-1537addad371,Male,white,nonhispanic,Suffolk County,1980-11-19,,false,34,18 to 34
+730,bd95a12b-3952-18b6-05c7-a63359196ef6,Female,white,nonhispanic,Suffolk County,1952-04-05,,false,69,65 to 79
+731,bdc8c851-5ad5-fbec-5a31-f91575c1b73b,Male,white,nonhispanic,Norfolk County,1960-07-26,,false,60,50 to 64
+732,bdf4f848-3365-b0bf-e179-4bb1ba9e86f3,Male,white,nonhispanic,Suffolk County,1935-10-10,,false,86,80 plus
+733,be46e222-cfa4-3658-5fdd-cd57faad3ff4,Male,white,hispanic,Suffolk County,1933-03-27,,false,87,80 plus
+734,be66cdbe-0379-ab61-5cd4-13c45362895b,Female,white,hispanic,Suffolk County,1923-06-21,2018-06-24,true,95,80 plus
+735,be90039b-4cb5-a969-9b98-23e89e42f421,Male,asian,nonhispanic,Suffolk County,1990-04-26,,false,31,18 to 34
+736,becb15c3-a135-8fb2-ea09-583043922a3a,Female,white,nonhispanic,Suffolk County,1948-05-30,,false,67,65 to 79
+737,bfb92693-49e7-7752-7a50-13d9fd9d3302,Male,black,nonhispanic,Middlesex County,1923-04-11,,false,98,80 plus
+738,bfbb45de-c406-ad1c-ea40-ecf54e76337f,Female,white,nonhispanic,Suffolk County,1936-10-27,,false,84,80 plus
+739,bfd88f6b-3a17-789b-d168-089c6ada0d16,Male,black,hispanic,Suffolk County,1973-09-09,,false,48,35 to 49
+740,bff05694-377c-4ee3-63af-131a07997d94,Female,black,nonhispanic,Suffolk County,1932-03-08,,false,89,80 plus
+741,bffc8c86-2d27-c630-83d3-a05f314aa7af,Male,white,nonhispanic,Middlesex County,1972-10-24,,false,46,35 to 49
+742,c06513da-7f35-b4eb-5bab-28c87ff97a10,Male,asian,nonhispanic,Middlesex County,1959-03-04,2014-11-16,true,55,50 to 64
+743,c0bf47bb-348e-11ea-0e8c-2d3b39882c2b,Male,white,nonhispanic,Suffolk County,1956-03-18,,false,65,65 to 79
+744,c0ce7000-bcff-c39c-705f-a81a147b3dfe,Female,white,nonhispanic,Norfolk County,1947-08-18,,false,73,65 to 79
+745,c0f9a025-ca5b-27ad-979c-d80f374da0d1,Male,other,nonhispanic,Suffolk County,1942-06-18,2015-02-02,true,72,65 to 79
+746,c17a27e0-0045-11df-4fe0-6520a7bebe0b,Male,other,nonhispanic,Suffolk County,1942-06-18,,false,75,65 to 79
+747,c1999cc3-345e-3ea1-d7b6-9d30cf0da842,Female,black,nonhispanic,Suffolk County,1940-05-13,,false,80,80 plus
+748,c1ac6ea2-b7a6-8bbb-2b2d-aaf5c118e0c6,Male,black,nonhispanic,Suffolk County,1952-04-01,2012-01-26,true,59,50 to 64
+749,c1ddd73b-2af1-19ee-40f3-50048992a999,Male,asian,nonhispanic,Suffolk County,1937-09-04,2018-05-16,true,80,80 plus
+750,c249fd8d-38fa-e836-dc53-f04364e988e9,Male,white,nonhispanic,Norfolk County,1933-12-09,,false,87,80 plus
+751,c2d53b0f-f011-97fa-d397-ece379b685fd,Female,black,hispanic,Suffolk County,1955-12-04,,false,65,65 to 79
+752,c32a972b-e26e-7ee3-5f55-d4209f53b4a8,Male,black,hispanic,Suffolk County,1990-12-13,,false,30,18 to 34
+753,c383e35a-0b12-9349-1009-4c3269b3c424,Male,white,nonhispanic,Middlesex County,1933-05-23,2014-12-21,true,81,80 plus
+754,c38b3acf-8a73-ade7-3d36-77ee50e98812,Male,white,nonhispanic,Suffolk County,1987-07-03,,false,33,18 to 34
+755,c433d427-f13e-7a0a-0568-6bf825b74cd1,Male,white,nonhispanic,Norfolk County,1951-03-31,,false,70,65 to 79
+756,c5075aeb-d3ca-189b-d687-5379e7319895,Male,black,nonhispanic,Suffolk County,1976-04-10,,false,44,35 to 49
+757,c53839c6-8871-a6ff-df1d-9e3d89c4d000,Male,white,nonhispanic,Middlesex County,1952-08-31,2021-05-15,true,68,65 to 79
+758,c5d38e3b-1e63-7f3d-ffdc-5b9edfc580af,Female,white,nonhispanic,Norfolk County,1947-05-22,,false,73,65 to 79
+759,c63b52eb-5cf9-82da-da5d-ad2c5029bb88,Female,white,nonhispanic,Middlesex County,1923-09-26,2020-07-09,true,96,80 plus
+760,c671765d-c0e8-1e05-ea0f-891eca11ccf8,Male,white,nonhispanic,Suffolk County,1952-05-17,,false,69,65 to 79
+761,c6ab680e-508c-8eb5-3065-e95cc9aa6612,Female,white,nonhispanic,Norfolk County,1964-10-06,,false,56,50 to 64
+762,c6b2ae50-d8d6-014f-bfff-27afbeb2e1e8,Male,white,nonhispanic,Norfolk County,1922-06-18,,false,99,80 plus
+763,c6e38dde-3d7b-da88-92f8-8e98bf4d58ca,Female,asian,nonhispanic,Suffolk County,1980-03-14,,false,41,35 to 49
+764,c7599ac8-488a-6bb0-d234-462c4a67390d,Female,white,nonhispanic,Suffolk County,1932-03-31,,false,89,80 plus
+765,c7c160d0-9f14-c10b-9767-d42551ab308b,Female,asian,nonhispanic,Suffolk County,1924-07-19,2016-08-31,true,92,80 plus
+766,c7c4cb4f-caf1-65f1-91d1-971baf8e9aa5,Female,white,nonhispanic,Norfolk County,1957-06-28,,false,63,50 to 64
+767,c7d58bd4-3674-2399-35b7-4d258f515440,Male,white,nonhispanic,Middlesex County,1949-02-16,,false,67,65 to 79
+768,c82a8390-0ffd-9808-0834-30f484c8be6d,Male,white,nonhispanic,Plymouth County,1975-12-06,,false,45,35 to 49
+769,c83e8f1b-8f35-5855-0d38-6ea6509ec619,Male,asian,nonhispanic,Middlesex County,1923-09-25,,false,98,80 plus
+770,c86a8d7c-98c1-332b-5c04-4301a0d2eac2,Female,white,nonhispanic,Suffolk County,1977-10-04,,false,43,35 to 49
+771,c87b91af-3193-69fb-b167-9fc1c50a05d3,Female,white,nonhispanic,Middlesex County,1959-02-14,2020-10-27,true,61,50 to 64
+772,c8df2044-d457-1251-6af1-f124fa0aad14,Male,black,nonhispanic,Suffolk County,1975-03-13,,false,46,35 to 49
+773,c9b3e7d1-3619-d20f-00c8-f4664ba8048e,Male,white,nonhispanic,Suffolk County,1956-10-26,,false,60,50 to 64
+774,c9fcb287-a69b-a40b-ece7-de807ef737ec,Male,black,nonhispanic,Suffolk County,1927-04-22,2011-07-12,true,84,80 plus
+775,ca46c770-710c-6cfc-b02f-152f7d6a9de0,Male,black,nonhispanic,Suffolk County,1991-06-22,,false,29,18 to 34
+776,cb1af831-358a-b44c-6681-275b8705fd3c,Female,white,nonhispanic,Norfolk County,1944-08-10,,false,76,65 to 79
+777,cb6510c1-9e38-6057-ff70-c136e18d8f04,Male,white,nonhispanic,Suffolk County,1974-07-15,,false,41,35 to 49
+778,cb6a4083-a9b6-e643-6406-76aeb685c70a,Female,black,hispanic,Suffolk County,1944-07-22,,false,77,65 to 79
+779,cb7d7fc1-e1c9-71db-3ec6-35e3072e64dd,Female,native,nonhispanic,Norfolk County,1939-09-28,,false,82,80 plus
+780,cc82a64a-f1f1-660d-fbde-2cd34aef8b9c,Female,white,hispanic,Suffolk County,1927-04-06,,false,93,80 plus
+781,cd2f81e1-ac45-c9af-6a3a-b526e22194c7,Female,white,nonhispanic,Norfolk County,1933-09-02,2017-09-20,true,84,80 plus
+782,cd7897f6-bfb4-683e-030f-b2267855bc9b,Female,black,nonhispanic,Suffolk County,1928-01-19,,false,93,80 plus
+783,cd7d9e02-c87d-7b8a-786c-2449376f9e62,Female,white,nonhispanic,Norfolk County,1971-07-08,,false,49,35 to 49
+784,cdf5486e-9522-d929-b2ed-30dd0e186fe5,Female,white,hispanic,Norfolk County,1966-06-01,,false,55,50 to 64
+785,ce9de8b9-f291-cea2-835e-c86b9a4ef91b,Female,black,nonhispanic,Suffolk County,1957-11-15,,false,63,50 to 64
+786,cea45305-4183-2e9b-f4c8-37220071f61d,Male,white,nonhispanic,Norfolk County,1980-09-23,,false,37,35 to 49
+787,cef18cf6-75e5-4a6c-56f7-87ebb55ff938,Male,white,nonhispanic,Norfolk County,1933-07-01,2018-04-08,true,84,80 plus
+788,cf4735be-de28-1f15-cd88-6a70fd1477cb,Male,asian,nonhispanic,Suffolk County,1988-09-17,,false,32,18 to 34
+789,cfad5cec-7809-7ba0-716b-5c892a4c3e9f,Male,white,nonhispanic,Suffolk County,1991-09-23,,false,29,18 to 34
+790,cfe76007-9d16-a6b4-628e-b6a6cd79bdcc,Male,white,nonhispanic,Middlesex County,1927-06-04,2012-03-08,true,84,80 plus
+791,cfed4dfb-1b23-e237-2af6-c3863f134f00,Male,native,hispanic,Suffolk County,1962-02-12,,false,59,50 to 64
+792,d027ce90-0be9-8099-389f-cfc468b53aea,Male,other,hispanic,Suffolk County,1948-03-05,,false,73,65 to 79
+793,d03ddf01-495e-b882-f722-bf2bb8aa59cf,Female,black,nonhispanic,Suffolk County,1956-03-13,,false,64,50 to 64
+794,d0e6f89b-cdcb-fd06-12d0-390311f2131c,Female,white,nonhispanic,Norfolk County,1951-09-24,,false,70,65 to 79
+795,d121ef59-2b73-f365-ed19-763b05f80794,Female,asian,nonhispanic,Suffolk County,1978-12-15,,false,42,35 to 49
+796,d14b5ecd-e7c8-4f73-75a5-bbdc79917c94,Female,white,nonhispanic,Norfolk County,1964-04-24,,false,57,50 to 64
+797,d157239a-9480-52e6-6f9f-b987bf404774,Female,white,nonhispanic,Middlesex County,1951-06-24,,false,70,65 to 79
+798,d1629b63-3486-1537-a088-cd641d231e86,Male,white,nonhispanic,Plymouth County,1922-04-13,,false,99,80 plus
+799,d1703421-cb91-03f2-c3ca-2416c484fd00,Female,white,nonhispanic,Suffolk County,1973-08-28,,false,40,35 to 49
+800,d24a4830-99cd-5eb4-7a38-1e1db54d1b86,Female,white,hispanic,Norfolk County,1925-06-01,,false,96,80 plus
+801,d24bf1cb-1ce5-ed65-3388-5dd6d3b405f3,Female,other,nonhispanic,Suffolk County,1923-10-06,,false,97,80 plus
+802,d2faa913-d854-102f-7022-2c5d2de2c0ae,Male,asian,nonhispanic,Middlesex County,1972-04-15,,false,49,35 to 49
+803,d30d80ca-f88c-bbdc-e56b-f32be78738c3,Male,white,nonhispanic,Suffolk County,1957-01-19,2016-01-31,true,59,50 to 64
+804,d31226c3-8d28-fccf-ea25-7a51e73d3d11,Female,black,hispanic,Suffolk County,1923-09-22,2012-01-26,true,88,80 plus
+805,d3212224-2a5f-6a90-e111-4de13c97882f,Female,white,nonhispanic,Suffolk County,1977-01-10,,false,39,35 to 49
+806,d333a341-4990-0f6c-5720-10afed25b70a,Female,asian,nonhispanic,Suffolk County,1960-11-16,,false,60,50 to 64
+807,d40ba361-8192-a8e6-b75c-5def4758fe3f,Female,white,nonhispanic,Norfolk County,1940-10-16,,false,81,80 plus
+808,d40beca5-a3ee-af10-4610-13ff02fa26cd,Male,asian,nonhispanic,Suffolk County,1964-04-23,,false,53,50 to 64
+809,d43127f6-d92e-26d3-818c-5c44009c9485,Female,white,hispanic,Suffolk County,1978-08-04,,false,33,18 to 34
+810,d4a99fce-93f2-144d-798e-c0c5c7ed5fd2,Female,white,nonhispanic,Middlesex County,1959-10-10,,false,59,50 to 64
+811,d5e6d112-f9ef-173b-fe14-e42b480f82c1,Male,asian,nonhispanic,Middlesex County,1924-11-19,2014-04-21,true,89,80 plus
+812,d64276bf-b90b-d586-4bec-8fee1dc68488,Female,white,nonhispanic,Middlesex County,1941-05-09,,false,80,80 plus
+813,d644e248-1127-2a63-a494-c570f926ba06,Female,asian,nonhispanic,Suffolk County,1932-11-06,,false,89,80 plus
+814,d65806a5-c79f-4ff4-6ca3-384c880cff4c,Male,white,nonhispanic,Norfolk County,1924-09-17,,false,96,80 plus
+815,d6636e8b-1bec-5eda-7b28-6b8c5fdfd065,Male,white,hispanic,Suffolk County,1943-09-12,,false,77,65 to 79
+816,d684571e-a784-ef61-429e-06fa0d2b1637,Male,white,nonhispanic,Middlesex County,1924-03-15,,false,97,80 plus
+817,d6eff870-2871-f485-e179-40f0dfe0735b,Female,white,nonhispanic,Norfolk County,1974-05-12,,false,47,35 to 49
+818,d7a8d68e-bce6-ab6b-e8e6-781298866470,Male,white,hispanic,Suffolk County,1927-05-14,2016-10-21,true,89,80 plus
+819,d856d6e6-4c98-e7a2-129b-44076c63d008,Male,white,nonhispanic,Suffolk County,1954-08-26,2012-10-17,true,58,50 to 64
+820,d8c74280-8a38-e115-b39c-f048871ff828,Male,white,nonhispanic,Middlesex County,1942-06-01,,false,79,65 to 79
+821,d9022f6b-bae7-3d48-2f27-a3a8ad65f328,Male,black,nonhispanic,Middlesex County,1959-12-02,,false,61,50 to 64
+822,d914fafd-57d0-dc6b-9f8f-c43235f5782c,Male,white,nonhispanic,Norfolk County,1988-12-08,,false,32,18 to 34
+823,d94cc195-75f0-660c-1c8b-c7ed9ab18dc3,Female,black,nonhispanic,Norfolk County,1935-09-25,,false,85,80 plus
+824,d965b61d-b246-b4cb-7177-1f5bdbc6a1fa,Male,white,hispanic,Suffolk County,1923-01-03,,false,92,80 plus
+825,d985cd4b-b1db-dfe8-4b07-66bc9b840ea0,Female,white,nonhispanic,Middlesex County,1931-03-27,,false,88,80 plus
+826,d987f077-6c49-b9c3-1217-0a435364edd0,Female,other,nonhispanic,Suffolk County,1927-02-05,2017-12-16,true,90,80 plus
+827,d9925cf2-3c9a-6d3d-6dd6-255e72b5bccf,Female,white,nonhispanic,Suffolk County,1964-01-05,,false,57,50 to 64
+828,d9dba405-bf77-af38-d617-1568ca2f329d,Male,white,nonhispanic,Norfolk County,1963-09-24,2015-03-31,true,51,50 to 64
+829,d9ec2e44-32e9-9148-179a-1653348cc4e2,Female,white,nonhispanic,Suffolk County,1964-01-05,2020-06-02,true,56,50 to 64
+830,d9f04fa2-1c29-1d3c-b529-27e0c6d2c01f,Female,black,nonhispanic,Suffolk County,1953-11-12,,false,67,65 to 79
+831,da77847d-3320-1280-d147-3d1d1199430b,Male,other,hispanic,Suffolk County,1948-03-05,2018-05-04,true,70,65 to 79
+832,da7825b5-255a-ebeb-b93a-06fb3081e2bb,Male,white,hispanic,Suffolk County,1935-10-01,,false,85,80 plus
+833,dabb67a9-bc4b-bc40-696e-65546a548d39,Male,white,nonhispanic,Suffolk County,1929-01-28,2016-04-22,true,87,80 plus
+834,dbc49a8f-0f3d-e9a3-0698-d0ef0a07a31e,Male,other,nonhispanic,Norfolk County,1966-04-08,,false,52,50 to 64
+835,dc1c3f75-0055-f155-132b-1ad7302720e0,Female,white,hispanic,Suffolk County,1946-03-14,,false,75,65 to 79
+836,dca6e740-e04e-b0e6-7a5f-d73b11b42d1a,Female,white,nonhispanic,Plymouth County,1940-02-14,,false,81,80 plus
+837,dccaefe2-518c-a083-d4ab-cea270ce521d,Female,white,hispanic,Suffolk County,1932-01-16,,false,89,80 plus
+838,dd62510c-8446-f3c9-1246-f7a0ffa42f6a,Female,black,hispanic,Suffolk County,1932-09-17,,false,88,80 plus
+839,de1f6a21-bdd3-0ccd-8a3c-b06e98a13cf2,Female,white,nonhispanic,Middlesex County,1922-03-30,,false,98,80 plus
+840,de60a9e4-1334-6078-c1f1-e5083bb20361,Male,asian,nonhispanic,Middlesex County,1929-01-19,,false,92,80 plus
+841,ded9d0c9-ae3c-a52a-2567-234bcf5a2294,Male,white,nonhispanic,Middlesex County,1933-01-31,2013-11-28,true,80,80 plus
+842,df02562a-4b08-41a7-3db7-d50f232164aa,Female,white,hispanic,Suffolk County,1979-07-14,,false,42,35 to 49
+843,df2da558-d276-40cb-eb61-625cf617935d,Female,white,nonhispanic,Suffolk County,1952-01-23,,false,69,65 to 79
+844,df306094-dcaf-df23-9a81-3d72e6c7661f,Female,black,nonhispanic,Suffolk County,1980-08-10,2018-12-28,true,38,35 to 49
+845,df607b64-3d5e-5795-1646-edd2ccf55192,Female,white,nonhispanic,Suffolk County,1927-11-06,,false,94,80 plus
+846,dfb73d25-556b-6d1f-fb4b-0fa4b63abf68,Male,black,hispanic,Suffolk County,1931-06-01,,false,90,80 plus
+847,e0161f94-5f08-3eff-04f5-3e6472173775,Male,white,nonhispanic,Norfolk County,1925-11-17,2021-05-01,true,95,80 plus
+848,e019d0db-35d0-9bee-c8d9-76036a7f618a,Female,black,nonhispanic,Suffolk County,1932-06-14,,false,88,80 plus
+849,e051f8a9-b93e-e32c-5b27-948e919f5590,Male,black,hispanic,Suffolk County,1950-06-15,,false,71,65 to 79
+850,e06e3a39-db6d-460a-d900-4fedf5f7900a,Female,black,nonhispanic,Suffolk County,1953-04-21,,false,68,65 to 79
+851,e0867090-d205-d292-5722-05a10eda9be8,Male,black,nonhispanic,Suffolk County,1925-11-16,,false,93,80 plus
+852,e0cc5f38-bb6e-d57c-80a4-76b6271700ea,Female,white,nonhispanic,Suffolk County,1942-06-11,,false,79,65 to 79
+853,e0d5ec6b-728f-ac09-4c4e-388bb59b7dd7,Male,white,nonhispanic,Middlesex County,1947-11-25,,false,73,65 to 79
+854,e0f27b95-e7cb-68d0-b6d9-b4281512037e,Male,black,nonhispanic,Suffolk County,1964-07-01,,false,47,35 to 49
+855,e0f9b98c-f983-cba1-9095-0e48d10f0195,Male,white,nonhispanic,Suffolk County,1961-07-07,,false,60,50 to 64
+856,e16d71a8-dd31-4df2-c53c-e34726854b7c,Female,white,nonhispanic,Suffolk County,1955-09-04,,false,66,65 to 79
+857,e2a89dff-75f1-0f59-2c9c-4bd6efcbcc23,Female,white,nonhispanic,Suffolk County,1929-05-15,2016-10-06,true,87,80 plus
+858,e2d8e1ed-6f63-54e2-d14e-8346799e92ef,Male,white,hispanic,Suffolk County,1939-09-23,2022-01-27,true,82,80 plus
+859,e304e5e1-b556-d7ce-b776-eb6cea1e5143,Female,black,nonhispanic,Suffolk County,1946-01-16,,false,75,65 to 79
+860,e30f944e-7312-74f5-6836-9a9f8d97aba9,Female,white,nonhispanic,Middlesex County,1924-01-08,,false,97,80 plus
+861,e343f657-1eeb-e7c8-a831-4898b626e73a,Female,black,hispanic,Suffolk County,1932-10-24,2014-11-10,true,82,80 plus
+862,e34f9bdf-dd78-636f-c4b7-032078b1c2af,Male,asian,hispanic,Suffolk County,1977-04-19,,false,44,35 to 49
+863,e3a022ff-f2e0-87b2-a704-68ee3a715c17,Male,black,nonhispanic,Suffolk County,1942-06-16,,false,78,65 to 79
+864,e3eeac06-7f9d-8e95-5cce-2dea6641f469,Male,white,nonhispanic,Norfolk County,1931-02-12,2015-04-30,true,84,80 plus
+865,e4188722-f6a7-12f7-e0ef-644db467dd24,Female,white,nonhispanic,Suffolk County,1931-05-04,,false,90,80 plus
+866,e45ef69c-6d65-b93b-7c16-5df7c0542d0c,Male,asian,nonhispanic,Suffolk County,1983-11-01,,false,31,18 to 34
+867,e4b1590f-aad7-aea2-ee4b-16ba5db0ce35,Male,white,nonhispanic,Suffolk County,1939-10-30,,false,77,65 to 79
+868,e4db68b2-824e-d8b9-6555-420854c16078,Female,white,nonhispanic,Suffolk County,1933-01-07,,false,87,80 plus
+869,e5157d96-3816-ecbb-2129-ef9f1c920afe,Male,asian,nonhispanic,Suffolk County,1941-12-18,,false,73,65 to 79
+870,e520953a-ee37-4bf4-1df7-aec4b89fb761,Female,white,nonhispanic,Plymouth County,1980-11-16,,false,39,35 to 49
+871,e54023a5-ae9a-fea9-3ad3-08989ea5b5aa,Female,white,nonhispanic,Suffolk County,1985-01-17,,false,36,35 to 49
+872,e541fe35-5c40-5acc-aab1-f9a4f72d5c8d,Female,white,nonhispanic,Middlesex County,1941-02-20,,false,80,80 plus
+873,e5f1f408-41ee-ad26-0d59-3e5477bcc7ad,Female,white,hispanic,Suffolk County,1954-02-03,,false,59,50 to 64
+874,e628d813-fe39-4da4-e93b-ea406a130e54,Male,white,nonhispanic,Norfolk County,1978-01-04,,false,36,35 to 49
+875,e64a245c-04c8-47c2-1c4d-d26e2a5b56ab,Male,white,nonhispanic,Suffolk County,1975-02-05,,false,43,35 to 49
+876,e68c5e1a-990f-c7d3-bda8-cf4774f4f480,Female,white,nonhispanic,Suffolk County,1982-12-16,,false,38,35 to 49
+877,e6bca1f5-d166-438c-b627-15320eaade3f,Female,black,nonhispanic,Suffolk County,1979-06-24,,false,39,35 to 49
+878,e718d8a1-35ec-b9d4-0e93-54690f0c361d,Female,black,nonhispanic,Suffolk County,1955-04-13,,false,66,65 to 79
+879,e78af289-da60-41b5-a99c-b79a4a4a4679,Female,black,nonhispanic,Norfolk County,1925-01-15,2012-11-22,true,87,80 plus
+880,e7eaf3df-a981-d555-12d6-fdd50fa2631e,Male,white,hispanic,Suffolk County,1960-09-13,2018-03-06,true,57,50 to 64
+881,e820d05f-ab90-24e5-dd6c-ea36c64cfa30,Female,hawaiian,nonhispanic,Suffolk County,1981-06-09,,false,40,35 to 49
+882,e8406d5b-ad85-c535-2ec8-639ae5c409dd,Male,white,nonhispanic,Middlesex County,1925-05-04,,false,96,80 plus
+883,e85e3749-fff3-bd17-ff8c-7da886759a7b,Female,black,nonhispanic,Suffolk County,1937-03-05,,false,84,80 plus
+884,e8d1ee78-0fbe-18d2-ebbe-8575c378b4fc,Female,white,nonhispanic,Norfolk County,1931-12-13,2021-01-05,true,89,80 plus
+885,e8dddac7-b7cd-5aec-13b0-2128cf20a84a,Male,white,nonhispanic,Middlesex County,1925-01-28,,false,96,80 plus
+886,e8e6d03d-6ef5-0f95-5655-eb36ad1c602e,Male,hawaiian,nonhispanic,Suffolk County,1942-08-27,,false,78,65 to 79
+887,e8f13591-5d92-0b18-e0f1-2faa6c6f9bc3,Female,white,nonhispanic,Plymouth County,1958-06-29,,false,63,50 to 64
+888,e918253f-e8ca-404c-0419-0ba03a6cd669,Female,white,nonhispanic,Norfolk County,1986-01-02,,false,35,35 to 49
+889,e99ba27e-4155-1e2d-47ec-becb63cf695e,Male,white,nonhispanic,Suffolk County,1930-01-15,,false,91,80 plus
+890,ea365959-6902-a5c6-f713-a4992cd9a5f4,Female,white,nonhispanic,Suffolk County,1929-05-15,2020-04-25,true,90,80 plus
+891,ea4880d4-7b1e-a196-ba40-e644f3057f46,Male,white,nonhispanic,Suffolk County,1929-10-14,,false,91,80 plus
+892,ea9d6669-efc3-3c16-4f70-70cc1c1659d7,Female,white,nonhispanic,Suffolk County,1980-03-08,,false,41,35 to 49
+893,eac598ed-3711-9948-a5fe-94c870222887,Male,white,hispanic,Suffolk County,1966-09-23,,false,55,50 to 64
+894,eadeadde-1b80-76cc-6558-2b5b511be15a,Male,white,nonhispanic,Norfolk County,1926-09-17,2017-08-07,true,90,80 plus
+895,eaf5cbcf-e704-4f14-5383-4e5003d90034,Female,white,nonhispanic,Plymouth County,1923-10-03,2016-01-31,true,92,80 plus
+896,eafaabe5-1c4e-4a68-08c3-7c6252db7b43,Female,black,nonhispanic,Middlesex County,1960-10-23,,false,55,50 to 64
+897,ebfcdf5d-6dfd-5f3e-2860-b3f93f155790,Male,white,hispanic,Middlesex County,1941-12-08,2013-12-11,true,72,65 to 79
+898,ec7cb2f5-7af5-86c0-4c41-ecf7f0d85952,Female,white,nonhispanic,Norfolk County,1978-10-03,,false,43,35 to 49
+899,ec8baf4e-2197-8119-f8d4-2fa6547e84b3,Female,white,nonhispanic,Suffolk County,1990-02-05,,false,31,18 to 34
+900,ed5a29a9-c011-1d92-370f-b1b0cf81dbe3,Female,white,nonhispanic,Suffolk County,1982-08-09,2016-12-17,true,34,18 to 34
+901,eda6bc14-b236-e8c6-509a-b293e9cc688b,Male,white,nonhispanic,Suffolk County,1947-11-03,,false,74,65 to 79
+902,ede3ae85-72c9-2309-b072-30794c3e01c0,Female,white,nonhispanic,Suffolk County,1959-01-12,,false,62,50 to 64
+903,ede74b11-30d8-0835-59d0-519c2434f32b,Female,white,nonhispanic,Middlesex County,1953-06-06,,false,68,65 to 79
+904,ee010f0d-1894-297e-6ce8-7ca5286ac909,Male,white,nonhispanic,Middlesex County,1943-05-27,,false,78,65 to 79
+905,ee0ee532-9104-7e59-2fea-837a1d2dd434,Male,white,hispanic,Suffolk County,1943-04-13,2019-03-26,true,75,65 to 79
+906,ee96d0b5-a76a-6801-3112-b02b9b2f748e,Female,black,hispanic,Suffolk County,1953-10-13,,false,67,65 to 79
+907,ef045053-7be8-48a5-935e-1115da877558,Female,white,hispanic,Suffolk County,1931-10-21,2020-01-31,true,88,80 plus
+908,ef0eb1c5-5ef8-be88-e54c-4b68fbd77f20,Male,asian,nonhispanic,Suffolk County,1956-12-28,,false,64,50 to 64
+909,ef1c2350-a7ae-f165-a080-e55a06df7ae2,Male,white,nonhispanic,Norfolk County,1952-09-11,,false,68,65 to 79
+910,efc88338-99b1-0adf-5454-ee4ba87267e3,Female,white,nonhispanic,Plymouth County,1982-06-08,,false,39,35 to 49
+911,effa5529-9da5-05b0-d858-8a75dd77b350,Female,asian,nonhispanic,Suffolk County,1932-11-06,2017-09-19,true,84,80 plus
+912,f038296f-17bb-28ac-20b0-13438f286964,Male,white,nonhispanic,Suffolk County,1967-08-20,,false,54,50 to 64
+913,f06ef2bf-a35c-b6d6-44db-149397b5bd26,Male,white,nonhispanic,Middlesex County,1981-08-05,,false,39,35 to 49
+914,f10f2d5d-eb60-86a3-accb-abe6eb1312c0,Male,white,hispanic,Norfolk County,1969-03-21,,false,52,50 to 64
+915,f116b085-d008-e6c6-0cc9-80615a18c7dc,Male,white,nonhispanic,Norfolk County,1987-11-23,2014-02-13,true,26,18 to 34
+916,f152f20c-79ac-afd6-cfbd-85054c831677,Male,white,nonhispanic,Suffolk County,1957-07-21,,false,64,50 to 64
+917,f1729ee4-8177-96de-304e-deeffa55be1e,Male,asian,nonhispanic,Suffolk County,1944-04-14,,false,74,65 to 79
+918,f18dc46f-1bc3-3c89-1a9f-5afe1a07eb83,Male,white,hispanic,Suffolk County,1970-11-26,,false,50,50 to 64
+919,f1965716-2e16-0895-e7d4-7e316c1a6288,Female,white,nonhispanic,Suffolk County,1972-07-30,,false,45,35 to 49
+920,f21a9c39-abd4-4e57-575d-83e1c29484da,Female,white,nonhispanic,Plymouth County,1987-03-04,,false,34,18 to 34
+921,f2203fd5-1a2c-60cd-cae0-1416658880b6,Female,white,nonhispanic,Suffolk County,1939-09-21,,false,81,80 plus
+922,f2436301-8a23-a982-6445-3b7c54aeb670,Male,black,nonhispanic,Suffolk County,1940-07-23,,false,81,80 plus
+923,f27f268b-185d-a61e-d4e1-79ca18f48346,Male,white,hispanic,Suffolk County,1951-06-04,,false,64,50 to 64
+924,f284e57a-4038-2d22-4282-51acee43c2ac,Female,asian,nonhispanic,Norfolk County,1945-09-03,,false,75,65 to 79
+925,f29194e5-3f66-388b-f4d4-c9e533beaad8,Male,white,hispanic,Suffolk County,1948-03-28,,false,72,65 to 79
+926,f2cc87aa-5fe3-b115-38e2-091c282b510a,Female,white,nonhispanic,Suffolk County,1972-06-29,,false,48,35 to 49
+927,f374b1b9-2584-6724-ac25-db16a13d0920,Male,white,nonhispanic,Norfolk County,1928-05-14,,false,92,80 plus
+928,f3979e92-6b6c-67a0-aed9-6e07072cfaa6,Male,black,hispanic,Suffolk County,1936-06-11,,false,85,80 plus
+929,f39ec5de-b029-c6d4-2738-696ecab81a79,Male,white,nonhispanic,Suffolk County,1990-03-15,,false,23,18 to 34
+930,f44bdd2e-7a9f-20e3-1c3a-6639dd02d809,Male,white,nonhispanic,Middlesex County,1927-06-04,2018-07-14,true,91,80 plus
+931,f457aa0d-98bd-0d18-c4ae-753f51f70be6,Female,white,hispanic,Suffolk County,1967-04-03,,false,50,50 to 64
+932,f468b604-398a-bfbf-3787-9ab68db7b588,Male,white,nonhispanic,Middlesex County,1951-11-22,,false,69,65 to 79
+933,f46eb57b-e1e2-938d-e985-e02c92183b1b,Female,white,nonhispanic,Suffolk County,1944-02-21,,false,77,65 to 79
+934,f4a34af7-d34b-3a28-9287-c7df7c009e5a,Male,white,nonhispanic,Suffolk County,1978-12-17,,false,42,35 to 49
+935,f4b6639b-7a79-9331-a0f8-f83f73935032,Male,white,hispanic,Suffolk County,1923-01-30,,false,98,80 plus
+936,f4cde0dc-db22-5d98-5228-55121ae74cad,Female,white,nonhispanic,Suffolk County,1946-01-09,2012-09-29,true,66,65 to 79
+937,f5022604-ad35-60e2-dd21-c66d4555fc26,Female,white,nonhispanic,Suffolk County,1941-05-10,,false,74,65 to 79
+938,f543e999-394f-90f3-70d4-fea38b0d6786,Female,black,hispanic,Suffolk County,1923-09-07,,false,98,80 plus
+939,f55956c4-ac53-0777-18ec-b2fac3a7113a,Male,black,nonhispanic,Suffolk County,1936-02-18,2019-07-31,true,83,80 plus
+940,f6932663-d920-6e76-89e1-21a6b43cf03b,Male,asian,nonhispanic,Suffolk County,1976-01-07,,false,43,35 to 49
+941,f6f8ef47-024b-9348-47ff-301f11d8b818,Male,white,hispanic,Suffolk County,1958-07-13,,false,62,50 to 64
+942,f7be7a15-e966-0b3e-f408-31cf2294f43d,Male,white,nonhispanic,Norfolk County,1929-02-25,,false,92,80 plus
+943,f840a8c9-4cf1-01b7-bcc6-7f2de28a1090,Female,white,nonhispanic,Suffolk County,1953-12-27,,false,67,65 to 79
+944,f89472c6-994a-e5f2-c1c7-467509dfd857,Male,asian,nonhispanic,Middlesex County,1954-10-16,,false,58,50 to 64
+945,f898bd52-76d8-b18a-98d9-35621e90007f,Female,white,nonhispanic,Suffolk County,1923-12-07,,false,97,80 plus
+946,f938a4ca-a22b-67df-02d1-ac78dce93f4d,Male,white,nonhispanic,Suffolk County,1954-07-23,,false,59,50 to 64
+947,f9400f91-e17e-33e5-e8a9-9afb701391bf,Female,black,nonhispanic,Suffolk County,1978-06-08,,false,42,35 to 49
+948,f95b336a-ec12-455f-b118-7c7ccc965806,Female,white,nonhispanic,Norfolk County,1986-02-23,,false,29,18 to 34
+949,f966f8ba-a877-289a-7f05-3824956043c2,Female,white,nonhispanic,Suffolk County,1964-07-26,,false,57,50 to 64
+950,f9680fdc-351e-ebc2-0477-e0661c4980d2,Male,asian,nonhispanic,Suffolk County,1936-04-01,,false,84,80 plus
+951,f96addf5-81b9-0aab-7855-d208d3d352c5,Male,white,hispanic,Suffolk County,1928-12-25,2014-02-23,true,85,80 plus
+952,f998d76d-47dd-4de5-c4b8-49e2ad47fe88,Female,black,hispanic,Suffolk County,1976-10-31,,false,38,35 to 49
+953,f9a785f2-ef67-8c1f-1310-2e63ea2a9bc2,Female,white,hispanic,Suffolk County,1972-01-25,,false,49,35 to 49
+954,f9bcfd25-945c-4e3e-39f1-8ed50525a3e4,Female,white,nonhispanic,Norfolk County,1976-12-01,,false,40,35 to 49
+955,fa006887-d93c-d302-8b89-f3c25f88c0e1,Male,white,nonhispanic,Norfolk County,1952-11-02,,false,69,65 to 79
+956,fa53fdfe-9fb4-a535-b49b-3ce0fd0998cd,Female,white,nonhispanic,Suffolk County,1971-11-06,,false,50,50 to 64
+957,fa583e57-b4ff-e3c2-c48d-ef26e27a2031,Female,white,hispanic,Middlesex County,1969-02-14,,false,51,50 to 64
+958,faa8bebe-a2f1-fc09-eac3-a0a7f34513ad,Female,white,nonhispanic,Middlesex County,1938-03-26,,false,83,80 plus
+959,fb648081-114b-608c-e278-3612ec70023c,Male,white,nonhispanic,Suffolk County,1954-08-26,,false,66,65 to 79
+960,fb6f2c13-5402-0e06-23e7-b8f93d7f7ad4,Male,white,nonhispanic,Norfolk County,1977-07-31,,false,43,35 to 49
+961,fb77a596-afb5-6e06-8cb9-f9ca44b21b78,Female,white,nonhispanic,Suffolk County,1990-12-12,,false,30,18 to 34
+962,fb7e2537-087c-73f9-c289-60462c72a105,Male,white,nonhispanic,Plymouth County,1958-08-03,,false,62,50 to 64
+963,fba3d563-9dee-b05d-5598-57b56b9dd26c,Female,white,nonhispanic,Suffolk County,1951-03-01,2019-11-25,true,68,65 to 79
+964,fc01104b-f296-073d-3a06-77f1cc886950,Female,white,nonhispanic,Norfolk County,1947-11-11,,false,73,65 to 79
+965,fc42c38d-eb59-0c75-ca65-d8a3fa348f36,Male,white,nonhispanic,Suffolk County,1990-10-26,,false,30,18 to 34
+966,fc81fad8-86e1-4df2-0613-25019adf3e5d,Female,black,nonhispanic,Middlesex County,1922-03-24,,false,89,80 plus
+967,fc917948-c382-b79e-7bc4-ffbf74332ea3,Male,white,hispanic,Suffolk County,1966-04-01,,false,55,50 to 64
+968,fccc2df6-53b9-d3f1-15ee-680d30c44557,Male,white,nonhispanic,Suffolk County,1927-03-03,,false,92,80 plus
+969,fd035775-ec53-2c46-6d8e-2dff6cb501c8,Male,black,nonhispanic,Suffolk County,1981-10-26,,false,37,35 to 49
+970,fd986dd9-5b2c-c5f0-f358-6753e5612a80,Male,white,nonhispanic,Suffolk County,1935-09-12,,false,85,80 plus
+971,fea2a30d-f7c9-eeb0-9aad-5c711f55574f,Female,white,nonhispanic,Suffolk County,1985-12-28,,false,35,35 to 49
+972,fed6b162-942a-1344-f218-c733a0d7082d,Male,white,nonhispanic,Suffolk County,1938-01-02,,false,83,80 plus
+973,ff1b3c26-53a6-4590-ce79-a3f7269274ea,Female,white,nonhispanic,Middlesex County,1990-09-22,,false,31,18 to 34
+974,ff331e5c-ab16-e218-f39a-63e11de1ed75,Male,native,hispanic,Suffolk County,1927-07-10,,false,94,80 plus

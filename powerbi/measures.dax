@@ -1,0 +1,59 @@
+-- Massachusetts General Hospital Analytics: DAX measures
+-- Model: fact_encounter with dim_patient, dim_payer, dim_date; fact_procedure with dim_patient, dim_date
+-- fact_procedure[encounter_key] to fact_encounter[encounter_key] is kept inactive (use USERELATIONSHIP when needed)
+
+Patients = DISTINCTCOUNT ( fact_encounter[patient_key] )
+
+Encounters = COUNTROWS ( fact_encounter )
+
+Procedures = COUNTROWS ( fact_procedure )
+
+Claim Cost = SUM ( fact_encounter[total_claim_cost] )
+
+Payer Coverage = SUM ( fact_encounter[payer_coverage] )
+
+Uncovered Cost = [Claim Cost] - [Payer Coverage]
+
+Coverage Rate = DIVIDE ( [Payer Coverage], [Claim Cost] )
+
+Average Cost per Encounter = DIVIDE ( [Claim Cost], [Encounters] )
+
+Procedure Cost = SUM ( fact_procedure[base_cost] )
+
+Share of Claim Cost = DIVIDE ( [Claim Cost], CALCULATE ( [Claim Cost], ALLSELECTED () ) )
+
+Share of Encounters = DIVIDE ( [Encounters], CALCULATE ( [Encounters], ALLSELECTED () ) )
+
+Uninsured Share of Cost =
+DIVIDE ( CALCULATE ( [Claim Cost], dim_payer[payer_type] = "Uninsured" ), [Claim Cost] )
+
+Repeat Care Patients =
+COUNTROWS ( FILTER ( VALUES ( fact_encounter[patient_key] ), CALCULATE ( [Encounters] ) > 1 ) )
+
+Inpatient Stays = CALCULATE ( [Encounters], fact_encounter[encounter_class] = "inpatient" )
+
+Average Inpatient Hours =
+CALCULATE ( AVERAGE ( fact_encounter[duration_hours] ), fact_encounter[encounter_class] = "inpatient" )
+
+-- Calculated column on fact_encounter: days since the same patient's previous inpatient discharge
+fact_encounter[Days Since Discharge] =
+IF ( fact_encounter[encounter_class] = "inpatient",
+    VAR pat = fact_encounter[patient_key]
+    VAR st = fact_encounter[start_ts]
+    VAR prevStop =
+        CALCULATE ( MAX ( fact_encounter[stop_ts] ),
+            FILTER ( ALL ( fact_encounter ),
+                fact_encounter[patient_key] = pat && fact_encounter[encounter_class] = "inpatient"
+                    && fact_encounter[start_ts] < st ) )
+    RETURN IF ( NOT ISBLANK ( prevStop ), DATEDIFF ( prevStop, st, SECOND ) / 86400 ) )
+
+-- 30-day inpatient returns. Overlapping stays give a negative gap and are left out, as in the SQL view vw_inpatient_stay
+Inpatient Returns 30 Day =
+CALCULATE ( [Encounters],
+    fact_encounter[encounter_class] = "inpatient",
+    fact_encounter[Days Since Discharge] >= 0, fact_encounter[Days Since Discharge] <= 30 )
+
+-- Reported as a count. Add a rate only once the denominator (which stays qualify) is agreed.
+
+Patient Cost Rank =
+RANKX ( ALL ( dim_patient[patient_key] ), [Claim Cost], , DESC, Dense )

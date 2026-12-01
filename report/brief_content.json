@@ -1,0 +1,272 @@
+{
+ "pages": [
+  {
+   "kpis": [
+    {
+     "label": "Patients",
+     "value": "974",
+     "sub": "",
+     "icon": "people",
+     "alert": false
+    },
+    {
+     "label": "Encounters",
+     "value": "27,891",
+     "sub": "All care settings",
+     "icon": "visit",
+     "alert": false
+    },
+    {
+     "label": "Repeat care",
+     "value": "854",
+     "sub": "Patients seen again",
+     "icon": "return",
+     "alert": false
+    },
+    {
+     "label": "Inpatient stays",
+     "value": "1,135",
+     "sub": "153 patients",
+     "icon": "bed",
+     "alert": false
+    },
+    {
+     "label": "Returns in 30 days",
+     "value": "409",
+     "sub": "29 patients",
+     "icon": "readmit",
+     "alert": true
+    },
+    {
+     "label": "Median stay",
+     "value": "24 hrs",
+     "sub": "Inpatient",
+     "icon": "clock",
+     "alert": false
+    }
+   ],
+   "cards": [
+    {
+     "kicker": "Annual activity",
+     "title": "Encounter volumes were steady from 2015 to 2020",
+     "sub": "Encounters per year, 2011 to 2021",
+     "img": "01_encounters_year.png",
+     "story": "Annual encounters ranged from 2,228 to 2,519. The two spikes had different drivers. One procedure category accounted for 1,103 encounters in 2014, and vaccinations accounted for 1,001 in 2021.",
+     "alert": false,
+     "tall": true,
+     "aspect": 1.5
+    },
+    {
+     "kicker": "Care setting",
+     "title": "Ambulatory care accounted for 45% of encounters",
+     "sub": "Encounters by care setting, with share of all encounters",
+     "img": "02_class.png",
+     "story": "Inpatient care accounted for 4%, but the median stay was 24 hours. The median was 15 minutes for ambulatory, outpatient and urgent care encounters.",
+     "alert": false,
+     "tall": false,
+     "aspect": 0.55
+    },
+    {
+     "kicker": "Inpatient returns",
+     "title": "29 patients accounted for all 409 returns",
+     "sub": "Ten patients with the most returns within 30 days",
+     "img": "03_readmit_patients.png",
+     "story": "The five patients with the most returns each recorded between 34 and 52.",
+     "alert": true,
+     "tall": false,
+     "aspect": 0.55
+    },
+    {
+     "kicker": "Patient profile",
+     "title": "Nearly four in ten patients were 80 or older",
+     "sub": "Patients by age at last record and gender",
+     "img": "04_age_gender.png",
+     "story": "At their last recorded encounter, 369 of the 974 patients were 80 or older. Among the 29 patients with an inpatient return within 30 days, 22 were 65 or older.",
+     "alert": false,
+     "tall": false,
+     "aspect": 0.55
+    },
+    {
+     "kicker": "Reasons for care",
+     "title": "Heart failure was the most frequently recorded reason for care",
+     "sub": "Encounters by recorded reason, top six",
+     "img": "05_reasons.png",
+     "story": "It accounted for 1,738 encounters. Pregnancy ranked third by encounter volume and had the highest claim cost of any recorded reason, at $20.9m.",
+     "alert": false,
+     "tall": false,
+     "aspect": 0.55
+    }
+   ],
+   "layout": "tall",
+   "where": "Inpatient activity",
+   "title": "Five patients accounted for about half of inpatient returns within 30 days",
+   "lede": "Of 1,135 inpatient stays, 409 began within 30 days of a previous inpatient discharge. Those returns involved 29 patients, and five accounted for about half. With no reason recorded for 81% of returns, start with those five patients' admission histories to distinguish planned care from unplanned returns."
+  },
+  {
+   "kpis": [
+    {
+     "label": "Claim costs",
+     "value": "$101.5m",
+     "sub": "",
+     "icon": "money",
+     "alert": false
+    },
+    {
+     "label": "Cost per encounter",
+     "value": "$3,640",
+     "sub": "Average",
+     "icon": "receipt",
+     "alert": false
+    },
+    {
+     "label": "Payer coverage",
+     "value": "30.6%",
+     "sub": "$31.1m covered",
+     "icon": "shield",
+     "alert": false
+    },
+    {
+     "label": "Coverage gap",
+     "value": "$70.4m",
+     "sub": "69.4% of claim costs",
+     "icon": "gap",
+     "alert": true
+    },
+    {
+     "label": "Uninsured share",
+     "value": "31.6%",
+     "sub": "8,807 encounters",
+     "icon": "steth",
+     "alert": true
+    },
+    {
+     "label": "Top 10% by cost",
+     "value": "70.5%",
+     "sub": "Share of claim costs",
+     "icon": "pie",
+     "alert": false
+    }
+   ],
+   "cards": [
+    {
+     "kicker": "Cost by payer",
+     "title": "Uninsured encounters made up 32% of activity and 49% of claim costs",
+     "sub": "Claim cost by payer, split into covered and not covered",
+     "img": "06_payer_cost.png",
+     "story": "Medicare accounted for 41% of encounters and covered 78% of its $24.6m in claim costs.",
+     "alert": true,
+     "tall": true,
+     "aspect": 1.5
+    },
+    {
+     "kicker": "Coverage by payer type",
+     "title": "Government payers covered 83% of claim costs",
+     "sub": "Share of claim cost and share covered, by payer type",
+     "img": "07_payer_type.png",
+     "story": "Commercial payers covered 12%. Five commercial payers showed almost no recorded coverage. Blue Cross Blue Shield recorded 69.1%. Check the claims against payment records to establish what was paid.",
+     "alert": true,
+     "tall": false,
+     "aspect": 0.55
+    },
+    {
+     "kicker": "Cost concentration",
+     "title": "The costliest 10% of patients accounted for 70.5% of claim costs",
+     "sub": "Share of claim cost by patient decile, costliest first",
+     "img": "08_concentration.png",
+     "story": "The ten costliest patients alone accounted for 30.6%. Review their encounters to see which costs came from repeat care and which came from single episodes.",
+     "alert": false,
+     "tall": false,
+     "aspect": 0.55
+    },
+    {
+     "kicker": "Urgent care",
+     "title": "Urgent care accounted for 13% of encounters and 23% of claim costs",
+     "sub": "Share of encounters and share of claim cost, by care setting",
+     "img": "09_class_cost.png",
+     "story": "It averaged $6,369 per encounter and had the lowest recorded coverage of any care setting, at 13.1%.",
+     "alert": true,
+     "tall": false,
+     "aspect": 0.55
+    },
+    {
+     "kicker": "Procedures",
+     "title": "Electrical cardioversion accounted for 34% of procedure costs",
+     "sub": "Procedure cost for the five costliest procedures, with count",
+     "img": "10_procedures.png",
+     "story": "The 1,383 procedures totalled $35.8m, more than the next four procedures combined.",
+     "alert": false,
+     "tall": false,
+     "aspect": 0.55
+    }
+   ],
+   "layout": "tall",
+   "where": "Claims and payer coverage",
+   "title": "Uninsured encounters accounted for nearly half of claim costs",
+   "lede": "Of $101.5m in claim costs, payers covered $31.1m, leaving $70.4m without recorded payer coverage. Uninsured encounters accounted for $49.3m in claim costs, including $19.4m from urgent care alone. Separately, five commercial payers showed almost no recorded coverage across $14.1m in claims, making those claims a priority for payment reconciliation."
+  },
+  {
+   "kpis": [],
+   "cards": [],
+   "layout": "findings",
+   "where": "Findings and proposed actions",
+   "title": "Start with repeat inpatient returns and the largest coverage gaps",
+   "lede": "",
+   "pairs": [
+    {
+     "finding": "Five patients accounted for about half of recorded inpatient returns within 30 days.",
+     "action": "Review their admissions first. Classify planned and unplanned returns, then report the unplanned rate using a defined denominator.",
+     "alert": true
+    },
+    {
+     "finding": "81% of recorded returns had no admission reason.",
+     "action": "Review how admission reasons are captured and report the share of inpatient records with a completed reason field.",
+     "alert": true
+    },
+    {
+     "finding": "Uninsured urgent care accounted for $19.4m in claim costs.",
+     "action": "Start with urgent care when assessing whether eligible uninsured patients are being connected to coverage.",
+     "alert": true
+    },
+    {
+     "finding": "Five commercial payers showed almost no recorded coverage on $14.1m in claims.",
+     "action": "Reconcile a sample against billing and payment records to distinguish missing payment data from claims with no payment.",
+     "alert": false
+    },
+    {
+     "finding": "Claim costs were concentrated among a small group of patients.",
+     "action": "Review the main cost drivers and track recurring costly encounters separately from single episodes.",
+     "alert": false
+    }
+   ],
+   "how": [
+    "I modelled 27,891 encounters and 47,701 procedures in DuckDB using two fact tables.",
+    "I built 15 SQL views and nine data quality checks, including a window function view to identify inpatient returns within 30 days. I used Python to recalculate 86 reported figures from the source files. All 86 matched the SQL results.",
+    "I exported the model for Power BI with DAX measures and a report theme."
+   ],
+   "note": [
+    "143 inpatient stays start before the same patient's previous stay ends; I left these out of the return count.",
+    "Five commercial payers record almost no coverage, and 2022 holds only five weeks of data. Repeat care means more than one encounter of any kind, which is different from an inpatient return within 30 days."
+   ]
+  }
+ ],
+ "model_aspect": 0.6849557522123894,
+ "icons": {
+  "people": "<circle cx=\"9\" cy=\"8\" r=\"3.2\"/><path d=\"M3 20a6 6 0 0 1 12 0\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M15.5 14.2A5 5 0 0 1 21 19\"/>",
+  "visit": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"17\" rx=\"2\"/><path d=\"M8 2.5v3M16 2.5v3M4 9h16M12 12v6M9 15h6\"/>",
+  "return": "<path d=\"M4 12a8 8 0 1 0 2.4-5.7\"/><path d=\"M4 4v4h4\"/>",
+  "bed": "<path d=\"M3 18V7M3 14h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6\"/><circle cx=\"7\" cy=\"11\" r=\"2\"/>",
+  "readmit": "<path d=\"M3 7h13l-3-3M21 17H8l3 3\"/>",
+  "clock": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5V12l3 2\"/>",
+  "money": "<rect x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2.8\"/><path d=\"M6 9.5v5M18 9.5v5\"/>",
+  "receipt": "<path d=\"M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 21z\"/><path d=\"M9 8h6M9 12h6M9 16h3\"/>",
+  "shield": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
+  "gap": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z\"/><path d=\"M9 9l6 6M15 9l-6 6\"/>",
+  "pie": "<path d=\"M12 3a9 9 0 1 0 9 9h-9z\"/><path d=\"M15 3.5A9 9 0 0 1 20.5 9H15z\"/>",
+  "steth": "<path d=\"M6 3v6a5 5 0 0 0 10 0V3\"/><path d=\"M11 14v2a4 4 0 0 0 8 0v-2\"/><circle cx=\"19\" cy=\"12\" r=\"2\"/>"
+ },
+ "footers": [
+  "Source: Maven Analytics Hospital Patient Records, January 2011 to February 2022.",
+  "Source: Maven Analytics Hospital Patient Records, January 2011 to February 2022.",
+  "Inpatient return: an inpatient stay that starts within 30 days of the same patient's previous inpatient discharge. Source: Maven Analytics Hospital Patient Records, January 2011 to February 2022."
+ ]
+}
