@@ -29,10 +29,13 @@ function text(slide, t, o) {
 
 function band(slide, pg) {
   slide.background = { color: C.page };
-  text(slide, pg.where, { x: MX, y: 0.4, w: 8, h: 0.3, fontSize: 12, bold: true, color: C.sub });
+  slide.addShape("roundRect", { x: MX - 0.15, y: 0.18, w: PW - 2 * MX + 0.3, h: 0.62, rectRadius: 0.08, fill: { color: "FFFFFF" }, line: { color: C.line, width: 0.75 }, objectName: "Heading panel" });
+  text(slide, [{ text: pg.dataset, options: { fontSize: 18, bold: true, color: C.ink } },
+               { text: "     " + pg.dates + "     " + pg.where, options: { fontSize: 11.5, bold: false, color: C.sub } }],
+       { x: MX, y: 0.29, w: 11, h: 0.4, valign: "middle", objectName: "Data set heading" });
   text(slide, [{ text: "Prepared by ", options: {} }, { text: "Charity Umoh", options: { bold: true, breakLine: true } },
                { text: "Business Analyst, Business Intelligence" }],
-       { x: PW - MX - 4, y: 0.4, w: 4, h: 0.5, fontSize: 12, align: "right" });
+       { x: PW - MX - 4, y: 0.26, w: 4, h: 0.46, fontSize: 10.5, align: "right" });
   const two = pg.title.length > 60;
   text(slide, pg.title, { x: MX, y: 0.9, w: 14.2, h: two ? 1.15 : 0.62, fontFace: HEAD, fontSize: 30, bold: true, valign: "middle",
                           objectName: "Headline" });

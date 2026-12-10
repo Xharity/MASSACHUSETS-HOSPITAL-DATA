@@ -24,6 +24,10 @@ CSS = """
   .page { width: 1600px; height: 1680px; position: relative; background: var(--page); }
   .band { padding: 38px 60px 0; }
   .meta { display: flex; justify-content: space-between; font-size: 15px; font-weight: 600; color: var(--sub); }
+  .meta { align-items: center; background: #FFFFFF; border: 1px solid var(--line); border-radius: 12px; padding: 12px 22px; margin-bottom: 6px; }
+  .meta .where .ds { font-size: 24px; font-weight: 700; color: var(--ink); margin-right: 22px; }
+  .meta .where .dm { font-size: 14px; font-weight: 500; color: var(--sub); }
+  .meta .where .sec { margin-left: 22px; }
   .meta .who { text-align: right; line-height: 1.45; font-weight: 400; color: var(--ink); }
   h1 { font-weight: 800; font-size: 40px; line-height: 1.12; margin-top: 10px; max-width: 1420px; }
   .lede { font-size: 18px; line-height: 1.5; margin-top: 10px; max-width: 1440px; }
@@ -102,9 +106,14 @@ def card(k, h3, story, img, sub, alert=False, tall=False):
             f'<img src="../images/dashboard/{img}" alt="{k}"><div class="story">{story}</div></div>')
 
 
+DATASET = "Massachusetts General Hospital"
+DATES = "Patient records, January 2011 to February 2022"
+
+
 def band(where, h1, lede, kpis=""):
-    SPEC["pages"][-1].update(where=where, title=h1, lede=lede)
-    return (f'<div class="band"><div class="meta"><div class="where">{where}</div>'
+    SPEC["pages"][-1].update(where=where, dataset=DATASET, dates=DATES, title=h1, lede=lede)
+    return (f'<div class="band"><div class="meta"><div class="where"><span class="ds">{DATASET}</span>'
+            f'<span class="dm">{DATES}<span class="sec">{where}</span></span></div>'
             f'<div class="who">Prepared by <b>Charity Umoh</b><br>Business Analyst, Business Intelligence</div></div>'
             f'<h1>{h1}</h1>{f"<p class=lede>{lede}</p>" if lede else ""}{kpis}</div>')
 

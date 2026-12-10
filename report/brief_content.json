@@ -99,6 +99,8 @@
    ],
    "layout": "tall",
    "where": "Inpatient activity",
+   "dataset": "Massachusetts General Hospital",
+   "dates": "Patient records, January 2011 to February 2022",
    "title": "Five patients accounted for about half of inpatient returns within 30 days",
    "lede": "Of 1,135 inpatient stays, 409 began within 30 days of a previous inpatient discharge. Those returns involved 29 patients, and five accounted for about half. With no reason recorded for 81% of returns, start with those five patients' admission histories to distinguish planned care from unplanned returns."
   },
@@ -201,6 +203,8 @@
    ],
    "layout": "tall",
    "where": "Claims and payer coverage",
+   "dataset": "Massachusetts General Hospital",
+   "dates": "Patient records, January 2011 to February 2022",
    "title": "Uninsured encounters accounted for nearly half of claim costs",
    "lede": "Of $101.5m in claim costs, payers covered $31.1m, leaving $70.4m without recorded payer coverage. Uninsured encounters accounted for $49.3m in claim costs, including $19.4m from urgent care alone. Separately, five commercial payers showed almost no recorded coverage across $14.1m in claims, making those claims a priority for payment reconciliation."
   },
@@ -209,6 +213,8 @@
    "cards": [],
    "layout": "findings",
    "where": "Findings and proposed actions",
+   "dataset": "Massachusetts General Hospital",
+   "dates": "Patient records, January 2011 to February 2022",
    "title": "Start with repeat inpatient returns and the largest coverage gaps",
    "lede": "",
    "pairs": [
